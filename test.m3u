@@ -711,7 +711,7 @@ https://g1b.d72577a9dd0ec74.cfd/fbtv/mono.m3u8|Referer=https://taraftarium1092.x
 https://g1b.d72577a9dd0ec74.cfd/gstv/mono.m3u8|Referer=https://taraftarium1092.xyz/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36&Origin=https://taraftarium1092.xyz&Accept-Language=en-US&Accept=*/*&Cache-Control=no-cache&Pragma=no-cache&Sec-CH-UA-Mobile=?0&Sec-CH-UA-Platform="Windows"&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-name="TJK TV" tvg-logo="" group-title="Patron TV",TJK TV
 https://g1b.d72577a9dd0ec74.cfd/tjktv/mono.m3u8|Referer=https://taraftarium1092.xyz/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36&Origin=https://taraftarium1092.xyz&Accept-Language=en-US&Accept=*/*&Cache-Control=no-cache&Pragma=no-cache&Sec-CH-UA-Mobile=?0&Sec-CH-UA-Platform="Windows"&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
-# Guncelleme: 2026-12-02 16:39:57.606575
+# Guncelleme: 2026-12-03 18:41:41.395279
 # Toplam: 10
 #EXTINF:-1 tvg-name="beIN Sports 1" group-title="Atom TV",beIN Sports 1
 https://ronaldo.magnitude.workers.dev/?url=https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
@@ -733,301 +733,114 @@ https://ronaldo.magnitude.workers.dev/?url=https://css.d6e3ess4e065k2.help//ss/t
 https://ronaldo.magnitude.workers.dev/?url=https://css.d6e3ess4e065k2.help//ss2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="A Spor" group-title="Atom TV",A Spor
 https://ronaldo.magnitude.workers.dev/?url=https://css.d6e3ess4e065k2.help//aspor/tracks-v1a1/mono.m3u8
-#EXT-X-REFERER:https://taraftarium24.xyz/
-#EXTINF:-1 tvg-name="BeIN Sports 1" group-title="Andro TV",BeIN Sports 1
-https://andro.evrenesoglu101.click/checklist/batutest.m3u8
-#EXTINF:-1 tvg-name="BeIN Sports 2" group-title="Andro TV",BeIN Sports 2
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
-#EXTINF:-1 tvg-name="BeIN Sports 3" group-title="Andro TV",BeIN Sports 3
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs3.m3u8
-#EXTINF:-1 tvg-name="BeIN Sports 4" group-title="Andro TV",BeIN Sports 4
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 tvg-name="BeIN Sports 5" group-title="Andro TV",BeIN Sports 5
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 tvg-name="BeIN Sports Max 1" group-title="Andro TV",BeIN Sports Max 1
-https://andro.evrenesoglu101.click/checklist/androstreamlivebsm1.m3u8
-#EXTINF:-1 tvg-name="BeIN Sports Max 2" group-title="Andro TV",BeIN Sports Max 2
-https://andro.evrenesoglu101.click/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 tvg-name="S Sport" group-title="Andro TV",S Sport
-https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
-#EXTINF:-1 tvg-name="S Sport 2" group-title="Andro TV",S Sport 2
-https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
-#EXTINF:-1 tvg-name="S Sport Plus" group-title="Andro TV",S Sport Plus
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 tvg-name="Tivibu Spor" group-title="Andro TV",Tivibu Spor
-https://andro.evrenesoglu101.click/checklist/androstreamlivets.m3u8
-#EXTINF:-1 tvg-name="Tivibu Spor 1" group-title="Andro TV",Tivibu Spor 1
-https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8
-#EXTINF:-1 tvg-name="Tivibu Spor 2" group-title="Andro TV",Tivibu Spor 2
-https://andro.evrenesoglu101.click/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 tvg-name="Tivibu Spor 3" group-title="Andro TV",Tivibu Spor 3
-https://andro.evrenesoglu101.click/checklist/androstreamlivets3.m3u8
-#EXTINF:-1 tvg-name="Tivibu Spor 4" group-title="Andro TV",Tivibu Spor 4
-https://andro.evrenesoglu101.click/checklist/androstreamlivets4.m3u8
-#EXTINF:-1 tvg-name="Smart Spor 1" group-title="Andro TV",Smart Spor 1
-https://andro.evrenesoglu101.click/checklist/androstreamlivesm1.m3u8
-#EXTINF:-1 tvg-name="Smart Spor 2" group-title="Andro TV",Smart Spor 2
-https://andro.evrenesoglu101.click/checklist/androstreamlivesm2.m3u8
-#EXTINF:-1 tvg-name="Euro Sport 1" group-title="Andro TV",Euro Sport 1
-https://andro.evrenesoglu101.click/checklist/androstreamlivees1.m3u8
-#EXTINF:-1 tvg-name="Euro Sport 2" group-title="Andro TV",Euro Sport 2
-https://andro.evrenesoglu101.click/checklist/androstreamlivees2.m3u8
-#EXTINF:-1 tvg-name="iDMAN Tv" group-title="Andro TV",iDMAN Tv
-https://andro.evrenesoglu101.click/checklist/androstreamliveidm.m3u8
-#EXTINF:-1 tvg-name="Trt 1" group-title="Andro TV",Trt 1
-https://andro.evrenesoglu101.click/checklist/androstreamlivetrt1.m3u8
-#EXTINF:-1 tvg-name="Trt Spor" group-title="Andro TV",Trt Spor
-https://andro.evrenesoglu101.click/checklist/androstreamlivetrts.m3u8
-#EXTINF:-1 tvg-name="Trt Spor Yıldız" group-title="Andro TV",Trt Spor Yıldız
-https://andro.evrenesoglu101.click/checklist/androstreamlivetrtsy.m3u8
-#EXTINF:-1 tvg-name="Atv" group-title="Andro TV",Atv
-https://andro.evrenesoglu101.click/checklist/androstreamliveatv.m3u8
-#EXTINF:-1 tvg-name="A Spor" group-title="Andro TV",A Spor
-https://andro.evrenesoglu101.click/checklist/androstreamliveas.m3u8
-#EXTINF:-1 tvg-name="A2" group-title="Andro TV",A2
-https://andro.evrenesoglu101.click/checklist/androstreamlivea2.m3u8
-#EXTINF:-1 tvg-name="Tjk Tv" group-title="Andro TV",Tjk Tv
-https://andro.evrenesoglu101.click/checklist/androstreamlivetjk.m3u8
-#EXTINF:-1 tvg-name="Ht Spor" group-title="Andro TV",Ht Spor
-https://andro.evrenesoglu101.click/checklist/androstreamliveht.m3u8
-#EXTINF:-1 tvg-name="Nba Tv" group-title="Andro TV",Nba Tv
-https://andro.evrenesoglu101.click/checklist/androstreamlivenba.m3u8
-#EXTINF:-1 tvg-name="Tv8" group-title="Andro TV",Tv8
-https://andro.evrenesoglu101.click/checklist/androstreamlivetv8.m3u8
-#EXTINF:-1 tvg-name="Tv8,5" group-title="Andro TV",Tv8,5
-https://andro.evrenesoglu101.click/checklist/androstreamlivetv85.m3u8
-#EXTINF:-1 tvg-name="Tabi Spor" group-title="Andro TV",Tabi Spor
-https://andro.evrenesoglu101.click/checklist/androstreamlivetb.m3u8
-#EXTINF:-1 tvg-name="Tabi Spor 1" group-title="Andro TV",Tabi Spor 1
-https://andro.evrenesoglu101.click/checklist/androstreamlivetb1.m3u8
-#EXTINF:-1 tvg-name="Tabi Spor 2" group-title="Andro TV",Tabi Spor 2
-https://andro.evrenesoglu101.click/checklist/androstreamlivetb2.m3u8
-#EXTINF:-1 tvg-name="Tabi Spor 3" group-title="Andro TV",Tabi Spor 3
-https://andro.evrenesoglu101.click/checklist/androstreamlivetb3.m3u8
-#EXTINF:-1 tvg-name="Tabi Spor 4" group-title="Andro TV",Tabi Spor 4
-https://andro.evrenesoglu101.click/checklist/androstreamlivetb4.m3u8
-#EXTINF:-1 tvg-name="Tabi Spor 5" group-title="Andro TV",Tabi Spor 5
-https://andro.evrenesoglu101.click/checklist/androstreamlivetb5.m3u8
-#EXTINF:-1 tvg-name="Tabi Spor 6" group-title="Andro TV",Tabi Spor 6
-https://andro.evrenesoglu101.click/checklist/androstreamlivetb6.m3u8
-#EXTINF:-1 tvg-name="Tabi Spor 7" group-title="Andro TV",Tabi Spor 7
-https://andro.evrenesoglu101.click/checklist/androstreamlivetb7.m3u8
-#EXTINF:-1 tvg-name="Tabi Spor 8" group-title="Andro TV",Tabi Spor 8
-https://andro.evrenesoglu101.click/checklist/androstreamlivetb8.m3u8
-#EXTINF:-1 tvg-name="Fb Tv" group-title="Andro TV",Fb Tv
-https://andro.evrenesoglu101.click/checklist/androstreamlivefb.m3u8
-#EXTINF:-1 tvg-name="Cbc Sport" group-title="Andro TV",Cbc Sport
-https://andro.evrenesoglu101.click/checklist/androstreamlivecbcs.m3u8
-#EXTINF:-1 tvg-name="Gs Tv" group-title="Andro TV",Gs Tv
-https://andro.evrenesoglu101.click/checklist/androstreamlivegs.m3u8
-#EXTINF:-1 tvg-name="Sports Tv" group-title="Andro TV",Sports Tv
-https://andro.evrenesoglu101.click/checklist/androstreamlivesptstv.m3u8
-#EXTINF:-1 tvg-name="Exxen Tv" group-title="Andro TV",Exxen Tv
-https://andro.evrenesoglu101.click/checklist/androstreamliveexn.m3u8
-#EXTINF:-1 tvg-name="Exxen Sports 1" group-title="Andro TV",Exxen Sports 1
-https://andro.evrenesoglu101.click/checklist/androstreamliveexn1.m3u8
-#EXTINF:-1 tvg-name="Exxen Sports 2" group-title="Andro TV",Exxen Sports 2
-https://andro.evrenesoglu101.click/checklist/androstreamliveexn2.m3u8
-#EXTINF:-1 tvg-name="Exxen Sports 3" group-title="Andro TV",Exxen Sports 3
-https://andro.evrenesoglu101.click/checklist/androstreamliveexn3.m3u8
-#EXTINF:-1 tvg-name="Exxen Sports 4" group-title="Andro TV",Exxen Sports 4
-https://andro.evrenesoglu101.click/checklist/androstreamliveexn4.m3u8
-#EXTINF:-1 tvg-name="Exxen Sports 5" group-title="Andro TV",Exxen Sports 5
-https://andro.evrenesoglu101.click/checklist/androstreamliveexn5.m3u8
-#EXTINF:-1 tvg-name="Exxen Sports 6" group-title="Andro TV",Exxen Sports 6
-https://andro.evrenesoglu101.click/checklist/androstreamliveexn6.m3u8
-#EXTINF:-1 tvg-name="Exxen Sports 7" group-title="Andro TV",Exxen Sports 7
-https://andro.evrenesoglu101.click/checklist/androstreamliveexn7.m3u8
-#EXTINF:-1 tvg-name="Exxen Sports 8" group-title="Andro TV",Exxen Sports 8
-https://andro.evrenesoglu101.click/checklist/androstreamliveexn8.m3u8
-#EXTINF:-1 tvg-name="Kikstart - Meg And Center" group-title="Andro TV",[CANLI] Kikstart - Meg And Center
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001924.m3u8
-#EXTINF:-1 tvg-name="Republic Of Fa 19 - Cotton Picker 19" group-title="Andro TV",[CANLI] Republic Of Fa 19 - Cotton Picker 19
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001918.m3u8
-#EXTINF:-1 tvg-name="Liverpool Shevchenko - Psg Sharafutdinov" group-title="Andro TV",[CANLI] Liverpool Shevchenko - Psg Sharafutdinov
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001872.m3u8
-#EXTINF:-1 tvg-name="Rajamangala University Of Technology Tawan Ok 21 - Rajamangala University Of Technology Bangkok 21" group-title="Andro TV",[CANLI] Rajamangala University Of Technology Tawan Ok 21 - Rajamangala University Of Technology Bangkok 21
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002127.m3u8
-#EXTINF:-1 tvg-name="Kota Bandar Lampung - Kabupaten Tulang Bawang Barat" group-title="Andro TV",[CANLI] Kota Bandar Lampung - Kabupaten Tulang Bawang Barat
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002274.m3u8
-#EXTINF:-1 tvg-name="Shan United 20 - Ispe 20" group-title="Andro TV",[CANLI] Shan United 20 - Ispe 20
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002400.m3u8
-#EXTINF:-1 tvg-name="Ingulec Petrovo - Break Gorodenko" group-title="Andro TV",[CANLI] Ingulec Petrovo - Break Gorodenko
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002708.m3u8
-#EXTINF:-1 tvg-name="Norvec Alosdvxl - Fas Radahn" group-title="Andro TV",[CANLI] Norvec Alosdvxl - Fas Radahn
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002565.m3u8
-#EXTINF:-1 tvg-name="Bayout - Cherokee" group-title="Andro TV",[CANLI] Bayout - Cherokee
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002488.m3u8
-#EXTINF:-1 tvg-name="Sporting do Imbondeiro - Independente Candomble Bantu" group-title="Andro TV",[CANLI] Sporting do Imbondeiro - Independente Candomble Bantu
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002329.m3u8
-#EXTINF:-1 tvg-name="Mauhar - Seyla Sap" group-title="Andro TV",[CANLI] Mauhar - Seyla Sap
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002508.m3u8
-#EXTINF:-1 tvg-name="Barcelona Starkov - Liverpool Shevchenko" group-title="Andro TV",[CANLI] Barcelona Starkov - Liverpool Shevchenko
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002615.m3u8
-#EXTINF:-1 tvg-name="Kbsu Nalchik - Lsu Lugansk" group-title="Andro TV",[CANLI] Kbsu Nalchik - Lsu Lugansk
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002626.m3u8
-#EXTINF:-1 tvg-name="Zangezur - Hypers" group-title="Andro TV",[CANLI] Zangezur - Hypers
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002877.m3u8
-#EXTINF:-1 tvg-name="Almanya Legion - Cek Cumhuriyeti Kril" group-title="Andro TV",[CANLI] Almanya Legion - Cek Cumhuriyeti Kril
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002724.m3u8
-#EXTINF:-1 tvg-name="Kur-Araz - Qaradag Lokbatan" group-title="Andro TV",[CANLI] Kur-Araz - Qaradag Lokbatan
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002879.m3u8
-#EXTINF:-1 tvg-name="Agdas - Sirvan" group-title="Andro TV",[CANLI] Agdas - Sirvan
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002882.m3u8
-#EXTINF:-1 tvg-name="Hamburg (Amatörler) - Borussia (Amatörler)" group-title="Andro TV",[CANLI] Hamburg (Amatörler) - Borussia (Amatörler)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002855.m3u8
-#EXTINF:-1 tvg-name="Lobito - Futungo" group-title="Andro TV",[CANLI] Lobito - Futungo
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002824.m3u8
-#EXTINF:-1 tvg-name="Utrecht (Amatörler) - Heracles (Amatörler)" group-title="Andro TV",[CANLI] Utrecht (Amatörler) - Heracles (Amatörler)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002883.m3u8
-#EXTINF:-1 tvg-name="Portekiz (Samuel) - Italya (Harry)" group-title="Andro TV",[CANLI] Portekiz (Samuel) - Italya (Harry)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002884.m3u8
-#EXTINF:-1 tvg-name="Amsterdam+ - Cordoba+" group-title="Andro TV",[CANLI] Amsterdam+ - Cordoba+
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002809.m3u8
-#EXTINF:-1 tvg-name="Bayern (Alpaka) - Manchester City (Lwin)" group-title="Andro TV",[CANLI] Bayern (Alpaka) - Manchester City (Lwin)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002733.m3u8
-#EXTINF:-1 tvg-name="Shanghai+ - Stuttgart+" group-title="Andro TV",[CANLI] Shanghai+ - Stuttgart+
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002786.m3u8
-#EXTINF:-1 tvg-name="ENGIN - DES" group-title="Andro TV",[CANLI] ENGIN - DES
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002872.m3u8
-#EXTINF:-1 tvg-name="Valhalla+ - Troya+" group-title="Andro TV",[CANLI] Valhalla+ - Troya+
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002806.m3u8
-#EXTINF:-1 tvg-name="INOSTR - VOSTOK" group-title="Andro TV",[CANLI] INOSTR - VOSTOK
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002880.m3u8
-#EXTINF:-1 tvg-name="Detroit + - Las Vegas +" group-title="Andro TV",[CANLI] Detroit + - Las Vegas +
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002835.m3u8
-#EXTINF:-1 tvg-name="Cincinnati + - Nashville +" group-title="Andro TV",[CANLI] Cincinnati + - Nashville +
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002685.m3u8
-#EXTINF:-1 tvg-name="VfL Bochum (Amatörler) - Karlsruher (Amatörler)" group-title="Andro TV",[CANLI] VfL Bochum (Amatörler) - Karlsruher (Amatörler)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002905.m3u8
-#EXTINF:-1 tvg-name="Beastmode - Magic Duo" group-title="Andro TV",[CANLI] Beastmode - Magic Duo
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001612.m3u8
-#EXTINF:-1 tvg-name="Lynx - Archers" group-title="Andro TV",[CANLI] Lynx - Archers
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001758.m3u8
-#EXTINF:-1 tvg-name="Pnl Marauders - Vortex" group-title="Andro TV",[CANLI] Pnl Marauders - Vortex
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001757.m3u8
-#EXTINF:-1 tvg-name="Shenyang Seagulls - Fuzhou Guardians" group-title="Andro TV",[CANLI] Shenyang Seagulls - Fuzhou Guardians
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001743.m3u8
-#EXTINF:-1 tvg-name="Problems - Tandem" group-title="Andro TV",[CANLI] Problems - Tandem
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002189.m3u8
-#EXTINF:-1 tvg-name="Mostodons - Gunners" group-title="Andro TV",[CANLI] Mostodons - Gunners
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002193.m3u8
-#EXTINF:-1 tvg-name="Rangers - Beast" group-title="Andro TV",[CANLI] Rangers - Beast
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002426.m3u8
-#EXTINF:-1 tvg-name="Forward - Atlant" group-title="Andro TV",[CANLI] Forward - Atlant
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002413.m3u8
-#EXTINF:-1 tvg-name="Pnl Breakers - Phantoms" group-title="Andro TV",[CANLI] Pnl Breakers - Phantoms
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002386.m3u8
-#EXTINF:-1 tvg-name="Jinan Cyclones - Xi An Legends" group-title="Andro TV",[CANLI] Jinan Cyclones - Xi An Legends
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002453.m3u8
-#EXTINF:-1 tvg-name="Osaka Sangyo University - Mukogawa University" group-title="Andro TV",[CANLI] Osaka Sangyo University - Mukogawa University
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002442.m3u8
-#EXTINF:-1 tvg-name="Locomotive - Yenisei" group-title="Andro TV",[CANLI] Locomotive - Yenisei
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002460.m3u8
-#EXTINF:-1 tvg-name="Samara - Tyumen" group-title="Andro TV",[CANLI] Samara - Tyumen
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002227.m3u8
-#EXTINF:-1 tvg-name="Bears - Dragons" group-title="Andro TV",[CANLI] Bears - Dragons
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002546.m3u8
-#EXTINF:-1 tvg-name="Simferopol (Bayanlar) - Naberezhnye Chelny (Bayanlar)" group-title="Andro TV",[CANLI] Simferopol (Bayanlar) - Naberezhnye Chelny (Bayanlar)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002441.m3u8
-#EXTINF:-1 tvg-name="Maykop - Nalchik" group-title="Andro TV",[CANLI] Maykop - Nalchik
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002431.m3u8
-#EXTINF:-1 tvg-name="Ibk Immortal 21 - Chakra Sakti 21" group-title="Andro TV",[CANLI] Ibk Immortal 21 - Chakra Sakti 21
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002594.m3u8
-#EXTINF:-1 tvg-name="Ncaa Jose Rizal Heavy Bombers - Arcelya Universal Chapters" group-title="Andro TV",[CANLI] Ncaa Jose Rizal Heavy Bombers - Arcelya Universal Chapters
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002723.m3u8
-#EXTINF:-1 tvg-name="University Of Marketing And Distribution Sciences - Kyoto University Of Advanced Sciences Female" group-title="Andro TV",[CANLI] University Of Marketing And Distribution Sciences - Kyoto University Of Advanced Sciences Female
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002698.m3u8
-#EXTINF:-1 tvg-name="Shooters FB - Vikings FB" group-title="Andro TV",[CANLI] Shooters FB - Vikings FB
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002675.m3u8
-#EXTINF:-1 tvg-name="IPBL Hawks - IPBL Hyenas" group-title="Andro TV",[CANLI] IPBL Hawks - IPBL Hyenas
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002781.m3u8
-#EXTINF:-1 tvg-name="No Limits - Untouchable" group-title="Andro TV",[CANLI] No Limits - Untouchable
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002775.m3u8
-#EXTINF:-1 tvg-name="IPBL Foxes (Bayanlar) - IPBL Sharks (Bayanlar)" group-title="Andro TV",[CANLI] IPBL Foxes (Bayanlar) - IPBL Sharks (Bayanlar)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002757.m3u8
-#EXTINF:-1 tvg-name="Magnitogorsk (Bayanlar) - Izhevsk (Bayanlar)" group-title="Andro TV",[CANLI] Magnitogorsk (Bayanlar) - Izhevsk (Bayanlar)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002820.m3u8
-#EXTINF:-1 tvg-name="Seoul Knights - Mobis Phoebus" group-title="Andro TV",[CANLI] Seoul Knights - Mobis Phoebus
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002864.m3u8
-#EXTINF:-1 tvg-name="Seoul Knights - Ulsan Mobis Phoebus" group-title="Andro TV",[CANLI] Seoul Knights - Ulsan Mobis Phoebus
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42006061.m3u8
-#EXTINF:-1 tvg-name="IPBL Bears - IPBL Octopus" group-title="Andro TV",[CANLI] IPBL Bears - IPBL Octopus
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002768.m3u8
-#EXTINF:-1 tvg-name="Kazan - Krasnodar" group-title="Andro TV",[CANLI] Kazan - Krasnodar
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002840.m3u8
-#EXTINF:-1 tvg-name="Egypt (TBL) - İspanya (TBL)" group-title="Andro TV",[CANLI] Egypt (TBL) - İspanya (TBL)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002785.m3u8
-#EXTINF:-1 tvg-name="Avustralya (TBL) - Germany (TBL)" group-title="Andro TV",[CANLI] Avustralya (TBL) - Germany (TBL)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002789.m3u8
-#EXTINF:-1 tvg-name="İspanya - Brezilya" group-title="Andro TV",[CANLI] İspanya - Brezilya
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002526.m3u8
-#EXTINF:-1 tvg-name="Letonya - İtalya" group-title="Andro TV",[CANLI] Letonya - İtalya
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002592.m3u8
-#EXTINF:-1 tvg-name="Sırbistan (Bayanlar) - Çin (Bayanlar)" group-title="Andro TV",[CANLI] Sırbistan (Bayanlar) - Çin (Bayanlar)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002082.m3u8
-#EXTINF:-1 tvg-name="ABD - Polonya" group-title="Andro TV",[CANLI] ABD - Polonya
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002511.m3u8
-#EXTINF:-1 tvg-name="Brezilya - Polonya" group-title="Andro TV",[CANLI] Brezilya - Polonya
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002744.m3u8
-#EXTINF:-1 tvg-name="Norveç Pro (Bayanlar) - Sırbistan Pro (Bayanlar)" group-title="Andro TV",[CANLI] Norveç Pro (Bayanlar) - Sırbistan Pro (Bayanlar)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002821.m3u8
-#EXTINF:-1 tvg-name="Zhaiyk (Bayanlar) - Atyrau (Bayanlar)" group-title="Andro TV",[CANLI] Zhaiyk (Bayanlar) - Atyrau (Bayanlar)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002901.m3u8
-#EXTINF:-1 tvg-name="İtalya (Bayanlar) - Japonya (Bayanlar)" group-title="Andro TV",[CANLI] İtalya (Bayanlar) - Japonya (Bayanlar)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002827.m3u8
-#EXTINF:-1 tvg-name="Dinamo (4x4) - Stroitel (4x4)" group-title="Andro TV",[CANLI] Dinamo (4x4) - Stroitel (4x4)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002787.m3u8
-#EXTINF:-1 tvg-name="Lions-Pro - Legion-Pro" group-title="Andro TV",[CANLI] Lions-Pro - Legion-Pro
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002564.m3u8
-#EXTINF:-1 tvg-name="Saphire-Pro (Bayanlar) - Granat-Pro (Bayanlar)" group-title="Andro TV",[CANLI] Saphire-Pro (Bayanlar) - Granat-Pro (Bayanlar)
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002383.m3u8
-#EXTINF:-1 tvg-name="HASSAN, BENJAMIN - CHUNG, YUN SEONG" group-title="Andro TV",[CANLI] HASSAN, BENJAMIN - CHUNG, YUN SEONG
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001030.m3u8
-#EXTINF:-1 tvg-name="Chengyiyi Yuan - Leyla Fiorella Britez Risso" group-title="Andro TV",[CANLI] Chengyiyi Yuan - Leyla Fiorella Britez Risso
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001118.m3u8
-#EXTINF:-1 tvg-name="WATANUKI, YOSUKE - CUI, JIE" group-title="Andro TV",[CANLI] WATANUKI, YOSUKE - CUI, JIE
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001183.m3u8
-#EXTINF:-1 tvg-name="Adil Kalyanpur - Prasad Ingale" group-title="Andro TV",[CANLI] Adil Kalyanpur - Prasad Ingale
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001211.m3u8
-#EXTINF:-1 tvg-name="AGUIARD, ENZO - O CONNELL, CHRISTOPHER" group-title="Andro TV",[CANLI] AGUIARD, ENZO - O CONNELL, CHRISTOPHER
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001290.m3u8
-#EXTINF:-1 tvg-name="Anna Petkovic - Alexa Karatancheva" group-title="Andro TV",[CANLI] Anna Petkovic - Alexa Karatancheva
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001527.m3u8
-#EXTINF:-1 tvg-name="Bianca Elena Barbulescu - Fanny Norin" group-title="Andro TV",[CANLI] Bianca Elena Barbulescu - Fanny Norin
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001551.m3u8
-#EXTINF:-1 tvg-name="Michaela Bayerlova - Beatris Spasova" group-title="Andro TV",[CANLI] Michaela Bayerlova - Beatris Spasova
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21001537.m3u8
-#EXTINF:-1 tvg-name="Natalya Vorobyeva - Veronica Manikova" group-title="Andro TV",[CANLI] Natalya Vorobyeva - Veronica Manikova
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002002.m3u8
-#EXTINF:-1 tvg-name="Tina Nadine Smith - Patricia Georgiana Goina" group-title="Andro TV",[CANLI] Tina Nadine Smith - Patricia Georgiana Goina
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002398.m3u8
-#EXTINF:-1 tvg-name="Mika Stojsavljevic - Lola Giza" group-title="Andro TV",[CANLI] Mika Stojsavljevic - Lola Giza
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002470.m3u8
-#EXTINF:-1 tvg-name="Dominika Pirohova - Aneta Kucmova" group-title="Andro TV",[CANLI] Dominika Pirohova - Aneta Kucmova
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002464.m3u8
-#EXTINF:-1 tvg-name="Amelia Paszun - Tena Lukas" group-title="Andro TV",[CANLI] Amelia Paszun - Tena Lukas
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002481.m3u8
-#EXTINF:-1 tvg-name="Kimmer Coppejans - Carlo Alberto Caniato" group-title="Andro TV",[CANLI] Kimmer Coppejans - Carlo Alberto Caniato
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002467.m3u8
-#EXTINF:-1 tvg-name="Mika Stojsavljevic - Lola Giza" group-title="Andro TV",[CANLI] Mika Stojsavljevic - Lola Giza
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42005273.m3u8
-#EXTINF:-1 tvg-name="Amelia Paszun - Tena Lukas" group-title="Andro TV",[CANLI] Amelia Paszun - Tena Lukas
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42005295.m3u8
-#EXTINF:-1 tvg-name="Kimmer Coppejans - Carlo Alberto Caniato" group-title="Andro TV",[CANLI] Kimmer Coppejans - Carlo Alberto Caniato
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42005267.m3u8
-#EXTINF:-1 tvg-name="Polina Leykina - Katerina Mandelikova" group-title="Andro TV",[CANLI] Polina Leykina - Katerina Mandelikova
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002572.m3u8
-#EXTINF:-1 tvg-name="Laura Svatikova - Viktoria Veleva" group-title="Andro TV",[CANLI] Laura Svatikova - Viktoria Veleva
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002514.m3u8
-#EXTINF:-1 tvg-name="Laura Svatikova - Viktoria Veleva" group-title="Andro TV",[CANLI] Laura Svatikova - Viktoria Veleva
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42005361.m3u8
-#EXTINF:-1 tvg-name="Petr Loganov - Dmitry Klenkov" group-title="Andro TV",[CANLI] Petr Loganov - Dmitry Klenkov
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002807.m3u8
-#EXTINF:-1 tvg-name="Maria Lazarenko - Mirjana Jovanovic" group-title="Andro TV",[CANLI] Maria Lazarenko - Mirjana Jovanovic
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002908.m3u8
-#EXTINF:-1 tvg-name="Elena Sineokova - Viktoria Konstantinova" group-title="Andro TV",[CANLI] Elena Sineokova - Viktoria Konstantinova
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21002865.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:beIN Sport 1 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivebiraz1.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:beIN Sport 2 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivebs2.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:beIN Sport 3 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivebs3.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:beIN Sport 4 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivebs4.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:beIN Sport 5 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivebs5.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:beIN Sport Max 1 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivebsm1.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:beIN Sport Max 2 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivebsm2.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:S Sport 1 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivess1.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:S Sport 2 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivess2.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tivibu Sport HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivets.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tivibu Sport 1 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivets1.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tivibu Sport 2 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivets2.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tivibu Sport 3 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivets3.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tivibu Sport 4 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivets4.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Smart Sport 1 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivesm1.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Smart Sport 2 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivesm2.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Euro Sport 1 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivees1.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Euro Sport 2 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivees2.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tabii HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivetb.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tabii 1 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivetb1.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tabii 2 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivetb2.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tabii 3 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivetb3.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tabii 4 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivetb4.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tabii 5 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivetb5.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tabii 6 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivetb6.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tabii 7 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivetb7.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Tabii 8 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamlivetb8.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Exxen HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamliveexn.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Exxen 1 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamliveexn1.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Exxen 2 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamliveexn2.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Exxen 3 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamliveexn3.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Exxen 4 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamliveexn4.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Exxen 5 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamliveexn5.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Exxen 6 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamliveexn6.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Exxen 7 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamliveexn7.m3u8
+#EXTINF:-1 group-title="Andro TV",TR:Exxen 8 HD-Mahsun
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu261.click/checklist/androstreamliveexn8.m3u8
 #EXTINF:-1 tvg-name="Yunanistan - Sırbistan - 22:45" group-title="Selcuk TV",Yunanistan - Sırbistan - 22:45
 https://dga1op10s1u3lea.aae77b66b9d557.click/live/selcukaspor/playlist.m3u8|Referer=https://www.selcuksportshd14e17ba2ad.xyz/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36&Origin=https://main.uxsyplayer6859599e6c.click&Accept-Language=en-US&Accept=*/*&Cache-Control=no-cache&Pragma=no-cache&Sec-CH-UA-Mobile=?0&Sec-CH-UA-Platform="Windows"&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-name="Almanya - Hollanda - 22:45" group-title="Selcuk TV",Almanya - Hollanda - 22:45
