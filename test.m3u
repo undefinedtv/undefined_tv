@@ -61,12 +61,12 @@ https://g1b.d72577a9dd0ec74.cfd/fbtv/mono.m3u8|Referer=https://taraftarium1093.x
 https://g1b.d72577a9dd0ec74.cfd/gstv/mono.m3u8|Referer=https://taraftarium1093.xyz/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36&Origin=https://taraftarium1093.xyz&Accept-Language=en-US&Accept=*/*&Cache-Control=no-cache&Pragma=no-cache&Sec-CH-UA-Mobile=?0&Sec-CH-UA-Platform="Windows"&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-name="TJK TV" tvg-logo="" group-title="Patron TV",TJK TV
 https://g1b.d72577a9dd0ec74.cfd/tjktv/mono.m3u8|Referer=https://taraftarium1093.xyz/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36&Origin=https://taraftarium1093.xyz&Accept-Language=en-US&Accept=*/*&Cache-Control=no-cache&Pragma=no-cache&Sec-CH-UA-Mobile=?0&Sec-CH-UA-Platform="Windows"&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
-# Guncelleme: 2026-12-09 18:46:52.300071
+# Guncelleme: 2026-12-10 08:09:24.993339
 # Toplam: 10
 #EXTINF:-1 tvg-name="beIN Sports 1" group-title="Atom TV",beIN Sports 1
 https://ronaldo.magnitude.workers.dev/?url=https://ds.s6e1tss9e06100.help//beyin1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 2" group-title="Atom TV",beIN Sports 2
-https://ronaldo.magnitude.workers.dev/?url=https://ds.s6e1tss9e06100.help//beyin1/tracks-v1a1/mono.m3u8
+https://ronaldo.magnitude.workers.dev/?url=https://ds.s6e1tss9e06100.help//b2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 3" group-title="Atom TV",beIN Sports 3
 https://ronaldo.magnitude.workers.dev/?url=https://ds.s6e1tss9e06100.help//b3/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 4" group-title="Atom TV",beIN Sports 4
@@ -85,8 +85,6 @@ https://ronaldo.magnitude.workers.dev/?url=https://ds.s6e1tss9e06100.help//ss2/t
 https://ronaldo.magnitude.workers.dev/?url=https://ds.s6e1tss9e06100.help//aspor/tracks-v1a1/mono.m3u8
 #EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 #EXT-X-ORIGIN:https://taraftarium24.xyz
-#EXTINF:-1 tvg-name="02:30 | Osasco - Eczacibasi" group-title="Maç Yayınları",02:30 | Osasco - Eczacibasi
-https://andro.evrenesoglu257.click/checklist/androstreamliveht.m3u8
 #EXTINF:-1 tvg-name="15:00 | Martin/Fernandez - Espana/Villa" group-title="Maç Yayınları",15:00 | Martin/Fernandez - Espana/Villa
 https://andro.evrenesoglu257.click/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 tvg-name="15:30 | Ümraniyespor - Boluspor" group-title="Maç Yayınları",15:30 | Ümraniyespor - Boluspor
@@ -100,7 +98,7 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 tvg-name="19:30 | Eczacibasi - Alianza Lima" group-title="Maç Yayınları",19:30 | Eczacibasi - Alianza Lima
 https://andro.evrenesoglu257.click/checklist/androstreamliveht.m3u8
 #EXTINF:-1 tvg-name="20:45 | Anderlecht - Hoffenheim" group-title="Maç Yayınları",20:45 | Anderlecht - Hoffenheim
-https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb1.m3u8
 #EXTINF:-1 tvg-name="20:45 | Ararat - NEC Nijmegen" group-title="Maç Yayınları",20:45 | Ararat - NEC Nijmegen
 https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
 #EXTINF:-1 tvg-name="20:45 | AZ Alkmaar - Sturm Graz" group-title="Maç Yayınları",20:45 | AZ Alkmaar - Sturm Graz
@@ -110,13 +108,13 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivess1.m3u8
 #EXTINF:-1 tvg-name="20:45 | Hapoel Beer Sheva - Juventus" group-title="Maç Yayınları",20:45 | Hapoel Beer Sheva - Juventus
 https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
 #EXTINF:-1 tvg-name="20:45 | Jagiellonia - Crystal Palace" group-title="Maç Yayınları",20:45 | Jagiellonia - Crystal Palace
-https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb2.m3u8
 #EXTINF:-1 tvg-name="20:45 | Marsilya - Celta Vigo" group-title="Maç Yayınları",20:45 | Marsilya - Celta Vigo
-https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb3.m3u8
 #EXTINF:-1 tvg-name="20:45 | NK Celje - Olympiakos" group-title="Maç Yayınları",20:45 | NK Celje - Olympiakos
 https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
 #EXTINF:-1 tvg-name="20:45 | Omonia - Celtic" group-title="Maç Yayınları",20:45 | Omonia - Celtic
-https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb4.m3u8
 #EXTINF:-1 tvg-name="20:45 | Rennes - Dinamo Zagreb" group-title="Maç Yayınları",20:45 | Rennes - Dinamo Zagreb
 https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
 #EXTINF:-1 tvg-name="20:45 | Trabzonspor - Jablonec" group-title="Maç Yayınları",20:45 | Trabzonspor - Jablonec
@@ -134,21 +132,25 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivess2.m3u8
 #EXTINF:-1 tvg-name="23:00 | Bayer Leverkusen - Beşiktaş" group-title="Maç Yayınları",23:00 | Bayer Leverkusen - Beşiktaş
 https://andro.evrenesoglu257.click/checklist/androstreamlivetrt1.m3u8
 #EXTINF:-1 tvg-name="23:00 | Benfica - OFI Crete" group-title="Maç Yayınları",23:00 | Benfica - OFI Crete
-https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb2.m3u8
 #EXTINF:-1 tvg-name="23:00 | Bournemouth - Viktoria Plzen" group-title="Maç Yayınları",23:00 | Bournemouth - Viktoria Plzen
-https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb1.m3u8
+#EXTINF:-1 tvg-name="23:00 | Brighton - Monaco" group-title="Maç Yayınları",23:00 | Brighton - Monaco
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb5.m3u8
 #EXTINF:-1 tvg-name="23:00 | Lech Poznan - Ferencvaros" group-title="Maç Yayınları",23:00 | Lech Poznan - Ferencvaros
-https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb4.m3u8
 #EXTINF:-1 tvg-name="23:00 | Levski Sofya - Lilleström" group-title="Maç Yayınları",23:00 | Levski Sofya - Lilleström
 https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
 #EXTINF:-1 tvg-name="23:00 | Lyon - St.Gilloise" group-title="Maç Yayınları",23:00 | Lyon - St.Gilloise
-https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb3.m3u8
 #EXTINF:-1 tvg-name="23:00 | Milan - Sunderland" group-title="Maç Yayınları",23:00 | Milan - Sunderland
 https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
 #EXTINF:-1 tvg-name="23:00 | Real Sociedad - Torreense" group-title="Maç Yayınları",23:00 | Real Sociedad - Torreense
 https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
 #EXTINF:-1 tvg-name="23:00 | Salzburg - Sparta Prag" group-title="Maç Yayınları",23:00 | Salzburg - Sparta Prag
 https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8
+#EXTINF:-1 tvg-name="23:00 | St.Truiden - Ajax" group-title="Maç Yayınları",23:00 | St.Truiden - Ajax
+https://andro.evrenesoglu257.click/checklist/androstreamlivetb6.m3u8
 #EXTINF:-1 tvg-name="23:00 | Vakifbank - Sesi Bauru" group-title="Maç Yayınları",23:00 | Vakifbank - Sesi Bauru
 https://andro.evrenesoglu257.click/checklist/androstreamliveht.m3u8
 #EXTINF:-1 tvg-name="20:00 | Çorum FK - Amedspor" group-title="Maç Yayınları",20:00 | Çorum FK - Amedspor
@@ -201,138 +203,188 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivess2.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamlivessplus1.m3u8
 #EXTINF:-1 tvg-name="23:00 | Elche - Sevilla" group-title="Maç Yayınları",23:00 | Elche - Sevilla
 https://andro.evrenesoglu257.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 tvg-name="00:20 | Internacional 20 - Fluminense Rj 20" group-title="Maç Yayınları",00:20 | Internacional 20 - Fluminense Rj 20
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240368.m3u8
-#EXTINF:-1 tvg-name="00:30 | Fluminense Lagoa Velha - River Plate Ipu" group-title="Maç Yayınları",00:30 | Fluminense Lagoa Velha - River Plate Ipu
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240373.m3u8
-#EXTINF:-1 tvg-name="00:30 | SC Internacional U-20 (w) - Fluminense RJ U-20 (w)" group-title="Maç Yayınları",00:30 | SC Internacional U-20 (w) - Fluminense RJ U-20 (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481069.m3u8
-#EXTINF:-1 tvg-name="01:13 | United + - Real +" group-title="Maç Yayınları",01:13 | United + - Real +
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240653.m3u8
-#EXTINF:-1 tvg-name="01:16 | LANDSCAPE - CADASTRE" group-title="Maç Yayınları",01:16 | LANDSCAPE - CADASTRE
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240668.m3u8
-#EXTINF:-1 tvg-name="01:20 | Cruzeiro Betania - Fortaleza Alegre" group-title="Maç Yayınları",01:20 | Cruzeiro Betania - Fortaleza Alegre
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240593.m3u8
-#EXTINF:-1 tvg-name="01:21 | Indy + - Louisville +" group-title="Maç Yayınları",01:21 | Indy + - Louisville +
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240584.m3u8
-#EXTINF:-1 tvg-name="01:28 | Freiburg (Amatörler) - Hansa (Amatörler)" group-title="Maç Yayınları",01:28 | Freiburg (Amatörler) - Hansa (Amatörler)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240629.m3u8
-#EXTINF:-1 tvg-name="01:30 | Beira Rio Ae - Arrayal" group-title="Maç Yayınları",01:30 | Beira Rio Ae - Arrayal
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240644.m3u8
-#EXTINF:-1 tvg-name="01:39 | FOSSIL - PSY" group-title="Maç Yayınları",01:39 | FOSSIL - PSY
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240667.m3u8
-#EXTINF:-1 tvg-name="01:44 | Maras - Cruzmaltina" group-title="Maç Yayınları",01:44 | Maras - Cruzmaltina
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240692.m3u8
-#EXTINF:-1 tvg-name="01:44 | Union (Amatörler) - Mainz (Amatörler)" group-title="Maç Yayınları",01:44 | Union (Amatörler) - Mainz (Amatörler)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240628.m3u8
-#EXTINF:-1 tvg-name="01:44 | Barracudas - Runners" group-title="Maç Yayınları",01:44 | Barracudas - Runners
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240689.m3u8
-#EXTINF:-1 tvg-name="01:45 | Portonuevo (2x2) - Rambala (2x2)" group-title="Maç Yayınları",01:45 | Portonuevo (2x2) - Rambala (2x2)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240687.m3u8
-#EXTINF:-1 tvg-name="01:48 | Luce (3x3) - Lampone (3x3)" group-title="Maç Yayınları",01:48 | Luce (3x3) - Lampone (3x3)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240681.m3u8
-#EXTINF:-1 tvg-name="01:58 | Haidong - Dingxi" group-title="Maç Yayınları",01:58 | Haidong - Dingxi
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240686.m3u8
-#EXTINF:-1 tvg-name="00:00 | Sam Houston St. - Denver" group-title="Maç Yayınları",00:00 | Sam Houston St. - Denver
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480877.m3u8
-#EXTINF:-1 tvg-name="01:00 | Mcconnell Poison - Columbia College Koalas" group-title="Maç Yayınları",01:00 | Mcconnell Poison - Columbia College Koalas
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240523.m3u8
-#EXTINF:-1 tvg-name="01:00 | Saint Mary's Gaels (Bayanlar) - San Diego State Aztecs (Bayanlar)" group-title="Maç Yayınları",01:00 | Saint Mary's Gaels (Bayanlar) - San Diego State Aztecs (Bayanlar)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240515.m3u8
-#EXTINF:-1 tvg-name="01:00 | Saint Mary's (CA) (w) - San Diego St. (w)" group-title="Maç Yayınları",01:00 | Saint Mary's (CA) (w) - San Diego St. (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481363.m3u8
-#EXTINF:-1 tvg-name="01:20 | Dinamo NS - NS Bulls" group-title="Maç Yayınları",01:20 | Dinamo NS - NS Bulls
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481545.m3u8
-#EXTINF:-1 tvg-name="01:26 | Sam Houston State Bearkats - Denver Pioneers" group-title="Maç Yayınları",01:26 | Sam Houston State Bearkats - Denver Pioneers
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240272.m3u8
-#EXTINF:-1 tvg-name="01:30 | IPBL Beavers - IPBL Scorpions" group-title="Maç Yayınları",01:30 | IPBL Beavers - IPBL Scorpions
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240537.m3u8
-#EXTINF:-1 tvg-name="01:30 | Fortaleza Cearense - Pato Basquete" group-title="Maç Yayınları",01:30 | Fortaleza Cearense - Pato Basquete
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240648.m3u8
-#EXTINF:-1 tvg-name="01:30 | Fortaleza Basquete Cearense - Pato" group-title="Maç Yayınları",01:30 | Fortaleza Basquete Cearense - Pato
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481629.m3u8
-#EXTINF:-1 tvg-name="01:59 | İtalya (TBL) - Meksika (TBL)" group-title="Maç Yayınları",01:59 | İtalya (TBL) - Meksika (TBL)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240697.m3u8
-#EXTINF:-1 tvg-name="02:00 | Peru (TBL) - Malaysia (TBL)" group-title="Maç Yayınları",02:00 | Peru (TBL) - Malaysia (TBL)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240702.m3u8
-#EXTINF:-1 tvg-name="NBA 2K26. Cyber Euro League | Dubai (cyber) - Olympiacos SFP Pireus (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber Euro League | Dubai (cyber) - Olympiacos SFP Pireus (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57279403.m3u8
-#EXTINF:-1 tvg-name="NBA 2K26. Cyber Euro League | Real Madrid Baloncesto (cyber) - Baskonia (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber Euro League | Real Madrid Baloncesto (cyber) - Baskonia (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57278871.m3u8
-#EXTINF:-1 tvg-name="NBA 2K26. Cyber League | Golden State Warriors (cyber) - Oklahoma City Thunder (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber League | Golden State Warriors (cyber) - Oklahoma City Thunder (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57279129.m3u8
-#EXTINF:-1 tvg-name="NBA 2K26. Cyber League | Atlanta Hawks (cyber) - Los Angeles Clippers (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber League | Atlanta Hawks (cyber) - Los Angeles Clippers (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57278416.m3u8
-#EXTINF:-1 tvg-name="NBA 2K27. Cyber League | Portland Trail Blazers (cyber) - Los Angeles Lakers (cyber)" group-title="Maç Yayınları",NBA 2K27. Cyber League | Portland Trail Blazers (cyber) - Los Angeles Lakers (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57279130.m3u8
-#EXTINF:-1 tvg-name="00:00 | Sesi SP U-19 - Centro Olimpico U-19" group-title="Maç Yayınları",00:00 | Sesi SP U-19 - Centro Olimpico U-19
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481671.m3u8
-#EXTINF:-1 tvg-name="00:05 | Çin (Bayanlar) - Brezilya (Bayanlar)" group-title="Maç Yayınları",00:05 | Çin (Bayanlar) - Brezilya (Bayanlar)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240223.m3u8
-#EXTINF:-1 tvg-name="00:20 | BRASILIA VOLEI - SANCOR SEGUROS VOLEI LONDRINA" group-title="Maç Yayınları",00:20 | BRASILIA VOLEI - SANCOR SEGUROS VOLEI LONDRINA
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240319.m3u8
-#EXTINF:-1 tvg-name="00:30 | Brasilia Volei (w) - Maringa-Amavolei (w)" group-title="Maç Yayınları",00:30 | Brasilia Volei (w) - Maringa-Amavolei (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480971.m3u8
-#EXTINF:-1 tvg-name="01:00 | Vostok (4x4) - Molniya (4x4)" group-title="Maç Yayınları",01:00 | Vostok (4x4) - Molniya (4x4)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240438.m3u8
-#EXTINF:-1 tvg-name="01:00 | İtalya - Polonya" group-title="Maç Yayınları",01:00 | İtalya - Polonya
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240479.m3u8
-#EXTINF:-1 tvg-name="01:10 | ACVUNOESCCHAPECO - VILA NOVA VOLEIBOL" group-title="Maç Yayınları",01:10 | ACVUNOESCCHAPECO - VILA NOVA VOLEIBOL
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240566.m3u8
-#EXTINF:-1 tvg-name="01:20 | OLVA Latino Amisa (Women) - Circolo Sportivo Italiano (Women)" group-title="Maç Yayınları",01:20 | OLVA Latino Amisa (Women) - Circolo Sportivo Italiano (Women)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240601.m3u8
-#EXTINF:-1 tvg-name="01:30 | ABD (Pro) - Arjantin (Pro)" group-title="Maç Yayınları",01:30 | ABD (Pro) - Arjantin (Pro)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240615.m3u8
-#EXTINF:-1 tvg-name="01:30 | SESI U19 - Sentro Olimpiko U19" group-title="Maç Yayınları",01:30 | SESI U19 - Sentro Olimpiko U19
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240669.m3u8
-#EXTINF:-1 tvg-name="01:30 | Chapeco (w) - Vila Nova (w)" group-title="Maç Yayınları",01:30 | Chapeco (w) - Vila Nova (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481465.m3u8
-#EXTINF:-1 tvg-name="01:50 | Arjantin - ABD" group-title="Maç Yayınları",01:50 | Arjantin - ABD
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240699.m3u8
-#EXTINF:-1 tvg-name="01:50 | İtalya (Bayanlar) - Çin (Bayanlar)" group-title="Maç Yayınları",01:50 | İtalya (Bayanlar) - Çin (Bayanlar)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240698.m3u8
-#EXTINF:-1 tvg-name="21:40 | Avustralya - Arjantin" group-title="Maç Yayınları",21:40 | Avustralya - Arjantin
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240406.m3u8
-#EXTINF:-1 tvg-name="22:00 | Ukrayna - Çin" group-title="Maç Yayınları",22:00 | Ukrayna - Çin
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240457.m3u8
-#EXTINF:-1 tvg-name="22:50 | Bauru - Zhetysu" group-title="Maç Yayınları",22:50 | Bauru - Zhetysu
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21239819.m3u8
-#EXTINF:-1 tvg-name="23:30 | Latino Amisa (w) - Circolo Sportivo Italiano (w)" group-title="Maç Yayınları",23:30 | Latino Amisa (w) - Circolo Sportivo Italiano (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481535.m3u8
-#EXTINF:-1 tvg-name="00:00 | Janae Preston - Salma Djoubri" group-title="Maç Yayınları",00:00 | Janae Preston - Salma Djoubri
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240265.m3u8
-#EXTINF:-1 tvg-name="00:00 | Nicholas Meyers - Maddoxl Lundell" group-title="Maç Yayınları",00:00 | Nicholas Meyers - Maddoxl Lundell
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240254.m3u8
-#EXTINF:-1 tvg-name="00:07 | Janae Preston - Salma Djoubri" group-title="Maç Yayınları",00:07 | Janae Preston - Salma Djoubri
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480863.m3u8
-#EXTINF:-1 tvg-name="00:10 | Wesley Cotton - Gabriel Porras" group-title="Maç Yayınları",00:10 | Wesley Cotton - Gabriel Porras
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240276.m3u8
-#EXTINF:-1 tvg-name="00:10 | Victoria Mulville - Dia Evtimova" group-title="Maç Yayınları",00:10 | Victoria Mulville - Dia Evtimova
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240288.m3u8
-#EXTINF:-1 tvg-name="00:14 | Victoria Mulville - Dia Evtimova" group-title="Maç Yayınları",00:14 | Victoria Mulville - Dia Evtimova
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480909.m3u8
-#EXTINF:-1 tvg-name="00:20 | Raphael Botran Neutz - AJ Dim" group-title="Maç Yayınları",00:20 | Raphael Botran Neutz - AJ Dim
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240339.m3u8
-#EXTINF:-1 tvg-name="00:30 | Victor Zimin - Igor Feoktistov" group-title="Maç Yayınları",00:30 | Victor Zimin - Igor Feoktistov
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240347.m3u8
-#EXTINF:-1 tvg-name="00:40 | Isaac Guerrero Hernandez Teo Pillani - Leonardo Angeloni Antoni Fabre" group-title="Maç Yayınları",00:40 | Isaac Guerrero Hernandez Teo Pillani - Leonardo Angeloni Antoni Fabre
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240422.m3u8
-#EXTINF:-1 tvg-name="00:45 | Letizia Corsini - Corey Montoya" group-title="Maç Yayınları",00:45 | Letizia Corsini - Corey Montoya
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240453.m3u8
-#EXTINF:-1 tvg-name="00:50 | Artem Sarychev - Artem Yashchuk" group-title="Maç Yayınları",00:50 | Artem Sarychev - Artem Yashchuk
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240468.m3u8
-#EXTINF:-1 tvg-name="01:10 | Owen Megargee - Yesunge Ndumbe" group-title="Maç Yayınları",01:10 | Owen Megargee - Yesunge Ndumbe
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240561.m3u8
-#EXTINF:-1 tvg-name="01:20 | Joaquin Bianchi Tyler Mercier - Walid Ahouda Yassine Dlimi" group-title="Maç Yayınları",01:20 | Joaquin Bianchi Tyler Mercier - Walid Ahouda Yassine Dlimi
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240589.m3u8
-#EXTINF:-1 tvg-name="01:30 | Shelby Prince Cristina Rovira - Rasheeda McAdoo Mariella Thamm" group-title="Maç Yayınları",01:30 | Shelby Prince Cristina Rovira - Rasheeda McAdoo Mariella Thamm
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240680.m3u8
-#EXTINF:-1 tvg-name="23:00 | Ryan Newborn - Flora Farkaslaki Hints" group-title="Maç Yayınları",23:00 | Ryan Newborn - Flora Farkaslaki Hints
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21239914.m3u8
-#EXTINF:-1 tvg-name="23:10 | Stanislava Bobrovnikova - Capucine Jauffret" group-title="Maç Yayınları",23:10 | Stanislava Bobrovnikova - Capucine Jauffret
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21239992.m3u8
-#EXTINF:-1 tvg-name="23:22 | Stanislava Bobrovnikova - Capucine Jauffret" group-title="Maç Yayınları",23:22 | Stanislava Bobrovnikova - Capucine Jauffret
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480317.m3u8
+#EXTINF:-1 tvg-name="12:00 | Elite Kings FC - Royal Dagon FC" group-title="Maç Yayınları",12:00 | Elite Kings FC - Royal Dagon FC
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488075.m3u8
+#EXTINF:-1 tvg-name="12:30 | PGUFKSiT Kazan - YUFU Rostov-na-Donu" group-title="Maç Yayınları",12:30 | PGUFKSiT Kazan - YUFU Rostov-na-Donu
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244060.m3u8
+#EXTINF:-1 tvg-name="13:00 | Araz-Naxcıvan II - Neftchi Baku II" group-title="Maç Yayınları",13:00 | Araz-Naxcıvan II - Neftchi Baku II
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244307.m3u8
+#EXTINF:-1 tvg-name="13:00 | Shashemene City - Nib" group-title="Maç Yayınları",13:00 | Shashemene City - Nib
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244233.m3u8
+#EXTINF:-1 tvg-name="13:00 | Simal - MOIK Baku" group-title="Maç Yayınları",13:00 | Simal - MOIK Baku
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488829.m3u8
+#EXTINF:-1 tvg-name="13:00 | Shashemene Kenema - Nib FC" group-title="Maç Yayınları",13:00 | Shashemene Kenema - Nib FC
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488799.m3u8
+#EXTINF:-1 tvg-name="13:10 | Monolith+ - Academy+" group-title="Maç Yayınları",13:10 | Monolith+ - Academy+
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244538.m3u8
+#EXTINF:-1 tvg-name="13:10 | B-YSU - ASFL" group-title="Maç Yayınları",13:10 | B-YSU - ASFL
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244528.m3u8
+#EXTINF:-1 tvg-name="13:10 | Demizes - Kings FC" group-title="Maç Yayınları",13:10 | Demizes - Kings FC
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244512.m3u8
+#EXTINF:-1 tvg-name="13:11 | Sevilla (Quezzy) - Atletico Madrid (Cody)" group-title="Maç Yayınları",13:11 | Sevilla (Quezzy) - Atletico Madrid (Cody)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244508.m3u8
+#EXTINF:-1 tvg-name="13:13 | Birmingham + - Charleston +" group-title="Maç Yayınları",13:13 | Birmingham + - Charleston +
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244379.m3u8
+#EXTINF:-1 tvg-name="13:19 | St. Louis + - Fusion +" group-title="Maç Yayınları",13:19 | St. Louis + - Fusion +
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244458.m3u8
+#EXTINF:-1 tvg-name="13:19 | Dongying Oilers - Weifang Athletic" group-title="Maç Yayınları",13:19 | Dongying Oilers - Weifang Athletic
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244261.m3u8
+#EXTINF:-1 tvg-name="13:19 | Anteria (3x3) - Commander (3x3)" group-title="Maç Yayınları",13:19 | Anteria (3x3) - Commander (3x3)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244552.m3u8
+#EXTINF:-1 tvg-name="13:20 | Mirabel (2x2) - Mirador (2x2)" group-title="Maç Yayınları",13:20 | Mirabel (2x2) - Mirador (2x2)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244511.m3u8
+#EXTINF:-1 tvg-name="13:22 | Monsters (2x2) - Stars (2x2)" group-title="Maç Yayınları",13:22 | Monsters (2x2) - Stars (2x2)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244536.m3u8
+#EXTINF:-1 tvg-name="13:23 | INOSTR - MED" group-title="Maç Yayınları",13:23 | INOSTR - MED
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244502.m3u8
+#EXTINF:-1 tvg-name="13:24 | Bayern (Amatörler) - Stuttgart (Amatörler)" group-title="Maç Yayınları",13:24 | Bayern (Amatörler) - Stuttgart (Amatörler)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244403.m3u8
+#EXTINF:-1 tvg-name="13:36 | Fuxin - Hefei" group-title="Maç Yayınları",13:36 | Fuxin - Hefei
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244500.m3u8
+#EXTINF:-1 tvg-name="13:38 | YLPL - TYDA" group-title="Maç Yayınları",13:38 | YLPL - TYDA
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244469.m3u8
+#EXTINF:-1 tvg-name="13:41 | Cordoba+ - Mons+" group-title="Maç Yayınları",13:41 | Cordoba+ - Mons+
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244553.m3u8
+#EXTINF:-1 tvg-name="13:43 | Ichigo (sub) - Koumori (sub)" group-title="Maç Yayınları",13:43 | Ichigo (sub) - Koumori (sub)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244507.m3u8
+#EXTINF:-1 tvg-name="13:45 | Palermo+ - Stuttgart+" group-title="Maç Yayınları",13:45 | Palermo+ - Stuttgart+
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244531.m3u8
+#EXTINF:-1 tvg-name="13:45 | Maestro (sub) - Pushkar (sub)" group-title="Maç Yayınları",13:45 | Maestro (sub) - Pushkar (sub)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244506.m3u8
+#EXTINF:-1 tvg-name="13:50 | Daarusalaam - Yaaqshiid" group-title="Maç Yayınları",13:50 | Daarusalaam - Yaaqshiid
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244571.m3u8
+#EXTINF:-1 tvg-name="13:55 | Juventus (Exort) - RB Leipzig (Foks)" group-title="Maç Yayınları",13:55 | Juventus (Exort) - RB Leipzig (Foks)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244510.m3u8
+#EXTINF:-1 tvg-name="13:57 | ART - MATH" group-title="Maç Yayınları",13:57 | ART - MATH
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244493.m3u8
+#EXTINF:-1 tvg-name="13:58 | Picinguaba - Cafeara" group-title="Maç Yayınları",13:58 | Picinguaba - Cafeara
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244498.m3u8
+#EXTINF:-1 tvg-name="13:59 | Berliner Dynamo (Amatörler) - Alemannia Aachen (Amatörler)" group-title="Maç Yayınları",13:59 | Berliner Dynamo (Amatörler) - Alemannia Aachen (Amatörler)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244404.m3u8
+#EXTINF:-1 tvg-name="13:59 | Nijmegen (Amatörler) - Roda (Amatörler)" group-title="Maç Yayınları",13:59 | Nijmegen (Amatörler) - Roda (Amatörler)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244402.m3u8
+#EXTINF:-1 tvg-name="13:59 | Camama - Mungo" group-title="Maç Yayınları",13:59 | Camama - Mungo
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244556.m3u8
+#EXTINF:-1 tvg-name="Division 4х4 | Zwolle (Amatörler) - Heracles (Amatörler)" group-title="Maç Yayınları",Division 4х4 | Zwolle (Amatörler) - Heracles (Amatörler)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244577.m3u8
+#EXTINF:-1 tvg-name="12:00 | Bangladesh - Maldives" group-title="Maç Yayınları",12:00 | Bangladesh - Maldives
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488309.m3u8
+#EXTINF:-1 tvg-name="12:50 | MUIS (Women) - Royal OUIS Gulls (Women)" group-title="Maç Yayınları",12:50 | MUIS (Women) - Royal OUIS Gulls (Women)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244305.m3u8
+#EXTINF:-1 tvg-name="13:00 | Daegu KOGAS - Wonju Dongbu Promy" group-title="Maç Yayınları",13:00 | Daegu KOGAS - Wonju Dongbu Promy
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244221.m3u8
+#EXTINF:-1 tvg-name="13:00 | Daegu Korea Gas Corporation - Wonju Dongbu Promy" group-title="Maç Yayınları",13:00 | Daegu Korea Gas Corporation - Wonju Dongbu Promy
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488775.m3u8
+#EXTINF:-1 tvg-name="13:00 | Beijing Beikong (res.) - Jilin Northeast Tigers (res.)" group-title="Maç Yayınları",13:00 | Beijing Beikong (res.) - Jilin Northeast Tigers (res.)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488907.m3u8
+#EXTINF:-1 tvg-name="13:00 | Ningbo Fubon Rockets (res.) - Zhejiang Chouzhou Golden Bulls (res.)" group-title="Maç Yayınları",13:00 | Ningbo Fubon Rockets (res.) - Zhejiang Chouzhou Golden Bulls (res.)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488909.m3u8
+#EXTINF:-1 tvg-name="13:13 | Kazan - Krasnodar" group-title="Maç Yayınları",13:13 | Kazan - Krasnodar
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244191.m3u8
+#EXTINF:-1 tvg-name="13:16 | Jinan Cyclones - Xi'an Legends" group-title="Maç Yayınları",13:16 | Jinan Cyclones - Xi'an Legends
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21243919.m3u8
+#EXTINF:-1 tvg-name="13:20 | Pannonia BC - Olympia NS" group-title="Maç Yayınları",13:20 | Pannonia BC - Olympia NS
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42489103.m3u8
+#EXTINF:-1 tvg-name="13:23 | IPBL Foxes (Bayanlar) - IPBL Sharks (Bayanlar)" group-title="Maç Yayınları",13:23 | IPBL Foxes (Bayanlar) - IPBL Sharks (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244180.m3u8
+#EXTINF:-1 tvg-name="13:24 | Taipans - Next" group-title="Maç Yayınları",13:24 | Taipans - Next
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244128.m3u8
+#EXTINF:-1 tvg-name="13:27 | Ningbo Rockets II - Zhejiang Golden Bulls II" group-title="Maç Yayınları",13:27 | Ningbo Rockets II - Zhejiang Golden Bulls II
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244288.m3u8
+#EXTINF:-1 tvg-name="13:28 | Beijing Beikong II - Jilin Northeast Tigers II" group-title="Maç Yayınları",13:28 | Beijing Beikong II - Jilin Northeast Tigers II
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244287.m3u8
+#EXTINF:-1 tvg-name="13:35 | Spartacus - Pase" group-title="Maç Yayınları",13:35 | Spartacus - Pase
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244327.m3u8
+#EXTINF:-1 tvg-name="13:35 | IPBL Bears - IPBL Octopus" group-title="Maç Yayınları",13:35 | IPBL Bears - IPBL Octopus
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244174.m3u8
+#EXTINF:-1 tvg-name="13:36 | IPBL Hawks - IPBL Hyenas" group-title="Maç Yayınları",13:36 | IPBL Hawks - IPBL Hyenas
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244154.m3u8
+#EXTINF:-1 tvg-name="13:37 | Shakhty (Bayanlar) - Balashikha (Bayanlar)" group-title="Maç Yayınları",13:37 | Shakhty (Bayanlar) - Balashikha (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244212.m3u8
+#EXTINF:-1 tvg-name="13:52 | Belgorod - Saratov" group-title="Maç Yayınları",13:52 | Belgorod - Saratov
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244272.m3u8
+#EXTINF:-1 tvg-name="13:55 | Berezniki (Bayanlar) - Khimki (Bayanlar)" group-title="Maç Yayınları",13:55 | Berezniki (Bayanlar) - Khimki (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244182.m3u8
+#EXTINF:-1 tvg-name="13:56 | No Limits - Untouchable" group-title="Maç Yayınları",13:56 | No Limits - Untouchable
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244193.m3u8
+#EXTINF:-1 tvg-name="NBA 2K26. Cyber Euro League | Dubai (cyber) - Valencia (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber Euro League | Dubai (cyber) - Valencia (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57292140.m3u8
+#EXTINF:-1 tvg-name="NBA 2K26. Cyber Euro League | Maccabi Tel Aviv (cyber) - Hapoel Tel Aviv (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber Euro League | Maccabi Tel Aviv (cyber) - Hapoel Tel Aviv (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291601.m3u8
+#EXTINF:-1 tvg-name="NBA 2K26. Cyber League | Dallas Mavericks (cyber) - Oklahoma City Thunder (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber League | Dallas Mavericks (cyber) - Oklahoma City Thunder (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291860.m3u8
+#EXTINF:-1 tvg-name="NBA 2K26. Cyber League | Los Angeles Clippers (cyber) - Minnesota Timberwolves (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber League | Los Angeles Clippers (cyber) - Minnesota Timberwolves (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291149.m3u8
+#EXTINF:-1 tvg-name="NBA 2K27. Cyber League | Atlanta Hawks (cyber) - Toronto Raptors (cyber)" group-title="Maç Yayınları",NBA 2K27. Cyber League | Atlanta Hawks (cyber) - Toronto Raptors (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291861.m3u8
+#EXTINF:-1 tvg-name="NBA 2K27. Cyber League | Cleveland Cavaliers (cyber) - Miami Heat (cyber)" group-title="Maç Yayınları",NBA 2K27. Cyber League | Cleveland Cavaliers (cyber) - Miami Heat (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291150.m3u8
+#EXTINF:-1 tvg-name="11:58 | Kostanay (w) - Kaysar (w)" group-title="Maç Yayınları",11:58 | Kostanay (w) - Kaysar (w)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488367.m3u8
+#EXTINF:-1 tvg-name="12:45 | Orenburzhie-UOR - Lokomotiv SSHOR" group-title="Maç Yayınları",12:45 | Orenburzhie-UOR - Lokomotiv SSHOR
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244269.m3u8
+#EXTINF:-1 tvg-name="13:00 | GS Caltex (Bayanlar) - Hyundai EC Hillstate (Bayanlar)" group-title="Maç Yayınları",13:00 | GS Caltex (Bayanlar) - Hyundai EC Hillstate (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244218.m3u8
+#EXTINF:-1 tvg-name="13:00 | Incheon KAL Jumbos - Seoul Woori Card" group-title="Maç Yayınları",13:00 | Incheon KAL Jumbos - Seoul Woori Card
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244213.m3u8
+#EXTINF:-1 tvg-name="13:00 | GS Caltex Seoul (w) - Suwon Hyundai (w)" group-title="Maç Yayınları",13:00 | GS Caltex Seoul (w) - Suwon Hyundai (w)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488769.m3u8
+#EXTINF:-1 tvg-name="13:11 | Arjantin - İspanya" group-title="Maç Yayınları",13:11 | Arjantin - İspanya
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244048.m3u8
+#EXTINF:-1 tvg-name="13:21 | İtalya (Pro) - Austria (Pro)" group-title="Maç Yayınları",13:21 | İtalya (Pro) - Austria (Pro)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244523.m3u8
+#EXTINF:-1 tvg-name="13:28 | Arjantin - Polonya" group-title="Maç Yayınları",13:28 | Arjantin - Polonya
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244133.m3u8
+#EXTINF:-1 tvg-name="13:31 | Kostanay (Bayanlar) - Kaysar (Bayanlar)" group-title="Maç Yayınları",13:31 | Kostanay (Bayanlar) - Kaysar (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244017.m3u8
+#EXTINF:-1 tvg-name="13:33 | Ukrayna - Letonya" group-title="Maç Yayınları",13:33 | Ukrayna - Letonya
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244409.m3u8
+#EXTINF:-1 tvg-name="13:46 | Rusya - İtalya" group-title="Maç Yayınları",13:46 | Rusya - İtalya
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244295.m3u8
+#EXTINF:-1 tvg-name="13:57 | Japonya (Bayanlar) - İtalya (Bayanlar)" group-title="Maç Yayınları",13:57 | Japonya (Bayanlar) - İtalya (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244041.m3u8
+#EXTINF:-1 tvg-name="13:57 | Çin (Bayanlar) - ABD (Bayanlar)" group-title="Maç Yayınları",13:57 | Çin (Bayanlar) - ABD (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21243730.m3u8
+#EXTINF:-1 tvg-name="13:58 | Dinamo (4x4) - Stroitel (4x4)" group-title="Maç Yayınları",13:58 | Dinamo (4x4) - Stroitel (4x4)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244127.m3u8
+#EXTINF:-1 tvg-name="Belarus. Liga Pro | Molot-Pro - Plamya-Pro" group-title="Maç Yayınları",Belarus. Liga Pro | Molot-Pro - Plamya-Pro
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244108.m3u8
+#EXTINF:-1 tvg-name="11:00 | Kamilla Bartone - Lamis Alhussein Abdel Aziz" group-title="Maç Yayınları",11:00 | Kamilla Bartone - Lamis Alhussein Abdel Aziz
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21243475.m3u8
+#EXTINF:-1 tvg-name="11:04 | Kamilla Bartone - Lamis Alhussein Abdel Aziz" group-title="Maç Yayınları",11:04 | Kamilla Bartone - Lamis Alhussein Abdel Aziz
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42487283.m3u8
+#EXTINF:-1 tvg-name="12:00 | Thomas Drayton - Theo Coats" group-title="Maç Yayınları",12:00 | Thomas Drayton - Theo Coats
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21243931.m3u8
+#EXTINF:-1 tvg-name="12:15 | Nedunchezhiyan/Singh - Castelnuovo/Hsu" group-title="Maç Yayınları",12:15 | Nedunchezhiyan/Singh - Castelnuovo/Hsu
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244028.m3u8
+#EXTINF:-1 tvg-name="12:20 | Alam/Alcantara - Zapp/Oh" group-title="Maç Yayınları",12:20 | Alam/Alcantara - Zapp/Oh
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244057.m3u8
+#EXTINF:-1 tvg-name="12:20 | Karan Singh/Jeevan Nedunchezhiyan - Luca Castelnuovo/Hsu Jeffrey" group-title="Maç Yayınları",12:20 | Karan Singh/Jeevan Nedunchezhiyan - Luca Castelnuovo/Hsu Jeffrey
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488389.m3u8
+#EXTINF:-1 tvg-name="12:45 | Isaro/Sornlaksup - Delaney/Purcell" group-title="Maç Yayınları",12:45 | Isaro/Sornlaksup - Delaney/Purcell
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244175.m3u8
+#EXTINF:-1 tvg-name="12:52 | Ekaterina Tupitsyna - Alisa Ziatdinova" group-title="Maç Yayınları",12:52 | Ekaterina Tupitsyna - Alisa Ziatdinova
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244244.m3u8
+#EXTINF:-1 tvg-name="13:00 | Lui Maxted - Martin Borisiouk" group-title="Maç Yayınları",13:00 | Lui Maxted - Martin Borisiouk
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244302.m3u8
+#EXTINF:-1 tvg-name="13:00 | Shao/Shek - Aikawa/Zolotareva" group-title="Maç Yayınları",13:00 | Shao/Shek - Aikawa/Zolotareva
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244229.m3u8
+#EXTINF:-1 tvg-name="13:00 | Aidan Mchugh - Lorenzo Rottoli" group-title="Maç Yayınları",13:00 | Aidan Mchugh - Lorenzo Rottoli
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244300.m3u8
+#EXTINF:-1 tvg-name="13:06 | Lui Maxted - Martin Borisiouk" group-title="Maç Yayınları",13:06 | Lui Maxted - Martin Borisiouk
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488937.m3u8
+#EXTINF:-1 tvg-name="13:07 | Aidan Mchugh - Lorenzo Rottoli" group-title="Maç Yayınları",13:07 | Aidan Mchugh - Lorenzo Rottoli
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488933.m3u8
+#EXTINF:-1 tvg-name="13:15 | James Mcgloughlin - Jakub Prachar" group-title="Maç Yayınları",13:15 | James Mcgloughlin - Jakub Prachar
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244388.m3u8
+#EXTINF:-1 tvg-name="13:15 | Beatrice Ricci - Victoria Milovanova" group-title="Maç Yayınları",13:15 | Beatrice Ricci - Victoria Milovanova
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244366.m3u8
+#EXTINF:-1 tvg-name="13:20 | Elena Bartko - Stanislava Nuzhdina" group-title="Maç Yayınları",13:20 | Elena Bartko - Stanislava Nuzhdina
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244542.m3u8
+#EXTINF:-1 tvg-name="13:20 | Beatrice Ricci - Victoria Milovanova" group-title="Maç Yayınları",13:20 | Beatrice Ricci - Victoria Milovanova
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42489065.m3u8
+#EXTINF:-1 tvg-name="13:29 | Alla Dzhafarova - Oksana Nuzhnenko" group-title="Maç Yayınları",13:29 | Alla Dzhafarova - Oksana Nuzhnenko
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244340.m3u8
 #EXTINF:-1 tvg-name="BeIN Sports 1" group-title="Andro TV",BeIN Sports 1
 https://andro.evrenesoglu257.click/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 tvg-name="BeIN Sports 2" group-title="Andro TV",BeIN Sports 2
@@ -439,138 +491,188 @@ https://andro.evrenesoglu257.click/checklist/androstreamliveexn6.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamliveexn7.m3u8
 #EXTINF:-1 tvg-name="Exxen Sports 8" group-title="Andro TV",Exxen Sports 8
 https://andro.evrenesoglu257.click/checklist/androstreamliveexn8.m3u8
-#EXTINF:-1 tvg-name="00:20 | Internacional 20 - Fluminense Rj 20CANLI" group-title="Maç Yayınları",00:20 | Internacional 20 - Fluminense Rj 20CANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240368.m3u8
-#EXTINF:-1 tvg-name="00:30 | Fluminense Lagoa Velha - River Plate IpuCANLI" group-title="Maç Yayınları",00:30 | Fluminense Lagoa Velha - River Plate IpuCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240373.m3u8
-#EXTINF:-1 tvg-name="00:30 | SC Internacional U-20 (w) - Fluminense RJ U-20 (w)" group-title="Maç Yayınları",00:30 | SC Internacional U-20 (w) - Fluminense RJ U-20 (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481069.m3u8
-#EXTINF:-1 tvg-name="01:13 | United + - Real +" group-title="Maç Yayınları",01:13 | United + - Real +
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240653.m3u8
-#EXTINF:-1 tvg-name="01:16 | LANDSCAPE - CADASTRECANLI" group-title="Maç Yayınları",01:16 | LANDSCAPE - CADASTRECANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240668.m3u8
-#EXTINF:-1 tvg-name="01:20 | Cruzeiro Betania - Fortaleza AlegreCANLI" group-title="Maç Yayınları",01:20 | Cruzeiro Betania - Fortaleza AlegreCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240593.m3u8
-#EXTINF:-1 tvg-name="01:21 | Indy + - Louisville +" group-title="Maç Yayınları",01:21 | Indy + - Louisville +
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240584.m3u8
-#EXTINF:-1 tvg-name="01:28 | Freiburg (Amatörler) - Hansa (Amatörler)" group-title="Maç Yayınları",01:28 | Freiburg (Amatörler) - Hansa (Amatörler)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240629.m3u8
-#EXTINF:-1 tvg-name="01:30 | Beira Rio Ae - ArrayalCANLI" group-title="Maç Yayınları",01:30 | Beira Rio Ae - ArrayalCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240644.m3u8
-#EXTINF:-1 tvg-name="01:39 | FOSSIL - PSYCANLI" group-title="Maç Yayınları",01:39 | FOSSIL - PSYCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240667.m3u8
-#EXTINF:-1 tvg-name="01:44 | Maras - CruzmaltinaCANLI" group-title="Maç Yayınları",01:44 | Maras - CruzmaltinaCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240692.m3u8
-#EXTINF:-1 tvg-name="01:44 | Union (Amatörler) - Mainz (Amatörler)" group-title="Maç Yayınları",01:44 | Union (Amatörler) - Mainz (Amatörler)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240628.m3u8
-#EXTINF:-1 tvg-name="01:44 | Barracudas - RunnersCANLI" group-title="Maç Yayınları",01:44 | Barracudas - RunnersCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240689.m3u8
-#EXTINF:-1 tvg-name="01:45 | Portonuevo (2x2) - Rambala (2x2)" group-title="Maç Yayınları",01:45 | Portonuevo (2x2) - Rambala (2x2)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240687.m3u8
-#EXTINF:-1 tvg-name="01:48 | Luce (3x3) - Lampone (3x3)" group-title="Maç Yayınları",01:48 | Luce (3x3) - Lampone (3x3)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240681.m3u8
-#EXTINF:-1 tvg-name="01:58 | Haidong - DingxiCANLI" group-title="Maç Yayınları",01:58 | Haidong - DingxiCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240686.m3u8
-#EXTINF:-1 tvg-name="00:00 | Sam Houston St. - DenverCANLI" group-title="Maç Yayınları",00:00 | Sam Houston St. - DenverCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480877.m3u8
-#EXTINF:-1 tvg-name="01:00 | Mcconnell Poison - Columbia College KoalasCANLI" group-title="Maç Yayınları",01:00 | Mcconnell Poison - Columbia College KoalasCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240523.m3u8
-#EXTINF:-1 tvg-name="01:00 | Saint Mary's Gaels (Bayanlar) - San Diego State Aztecs (Bayanlar)" group-title="Maç Yayınları",01:00 | Saint Mary's Gaels (Bayanlar) - San Diego State Aztecs (Bayanlar)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240515.m3u8
-#EXTINF:-1 tvg-name="01:00 | Saint Mary's (CA) (w) - San Diego St. (w)" group-title="Maç Yayınları",01:00 | Saint Mary's (CA) (w) - San Diego St. (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481363.m3u8
-#EXTINF:-1 tvg-name="01:20 | Dinamo NS - NS BullsCANLI" group-title="Maç Yayınları",01:20 | Dinamo NS - NS BullsCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481545.m3u8
-#EXTINF:-1 tvg-name="01:26 | Sam Houston State Bearkats - Denver PioneersCANLI" group-title="Maç Yayınları",01:26 | Sam Houston State Bearkats - Denver PioneersCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240272.m3u8
-#EXTINF:-1 tvg-name="01:30 | IPBL Beavers - IPBL ScorpionsCANLI" group-title="Maç Yayınları",01:30 | IPBL Beavers - IPBL ScorpionsCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240537.m3u8
-#EXTINF:-1 tvg-name="01:30 | Fortaleza Cearense - Pato BasqueteCANLI" group-title="Maç Yayınları",01:30 | Fortaleza Cearense - Pato BasqueteCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240648.m3u8
-#EXTINF:-1 tvg-name="01:30 | Fortaleza Basquete Cearense - PatoCANLI" group-title="Maç Yayınları",01:30 | Fortaleza Basquete Cearense - PatoCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481629.m3u8
-#EXTINF:-1 tvg-name="01:59 | İtalya (TBL) - Meksika (TBL)" group-title="Maç Yayınları",01:59 | İtalya (TBL) - Meksika (TBL)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240697.m3u8
-#EXTINF:-1 tvg-name="02:00 | Peru (TBL) - Malaysia (TBL)" group-title="Maç Yayınları",02:00 | Peru (TBL) - Malaysia (TBL)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240702.m3u8
-#EXTINF:-1 tvg-name="NBA 2K26. Cyber Euro League | Dubai (cyber) - Olympiacos SFP Pireus (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber Euro League | Dubai (cyber) - Olympiacos SFP Pireus (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57279403.m3u8
-#EXTINF:-1 tvg-name="NBA 2K26. Cyber Euro League | Real Madrid Baloncesto (cyber) - Baskonia (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber Euro League | Real Madrid Baloncesto (cyber) - Baskonia (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57278871.m3u8
-#EXTINF:-1 tvg-name="NBA 2K26. Cyber League | Golden State Warriors (cyber) - Oklahoma City Thunder (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber League | Golden State Warriors (cyber) - Oklahoma City Thunder (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57279129.m3u8
-#EXTINF:-1 tvg-name="NBA 2K26. Cyber League | Atlanta Hawks (cyber) - Los Angeles Clippers (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber League | Atlanta Hawks (cyber) - Los Angeles Clippers (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57278416.m3u8
-#EXTINF:-1 tvg-name="NBA 2K27. Cyber League | Portland Trail Blazers (cyber) - Los Angeles Lakers (cyber)" group-title="Maç Yayınları",NBA 2K27. Cyber League | Portland Trail Blazers (cyber) - Los Angeles Lakers (cyber)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech57279130.m3u8
-#EXTINF:-1 tvg-name="00:00 | Sesi SP U-19 - Centro Olimpico U-19CANLI" group-title="Maç Yayınları",00:00 | Sesi SP U-19 - Centro Olimpico U-19CANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481671.m3u8
-#EXTINF:-1 tvg-name="00:05 | Çin (Bayanlar) - Brezilya (Bayanlar)" group-title="Maç Yayınları",00:05 | Çin (Bayanlar) - Brezilya (Bayanlar)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240223.m3u8
-#EXTINF:-1 tvg-name="00:20 | BRASILIA VOLEI - SANCOR SEGUROS VOLEI LONDRINACANLI" group-title="Maç Yayınları",00:20 | BRASILIA VOLEI - SANCOR SEGUROS VOLEI LONDRINACANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240319.m3u8
-#EXTINF:-1 tvg-name="00:30 | Brasilia Volei (w) - Maringa-Amavolei (w)" group-title="Maç Yayınları",00:30 | Brasilia Volei (w) - Maringa-Amavolei (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480971.m3u8
-#EXTINF:-1 tvg-name="01:00 | Vostok (4x4) - Molniya (4x4)" group-title="Maç Yayınları",01:00 | Vostok (4x4) - Molniya (4x4)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240438.m3u8
-#EXTINF:-1 tvg-name="01:00 | İtalya - PolonyaCANLI" group-title="Maç Yayınları",01:00 | İtalya - PolonyaCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240479.m3u8
-#EXTINF:-1 tvg-name="01:10 | ACVUNOESCCHAPECO - VILA NOVA VOLEIBOLCANLI" group-title="Maç Yayınları",01:10 | ACVUNOESCCHAPECO - VILA NOVA VOLEIBOLCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240566.m3u8
-#EXTINF:-1 tvg-name="01:20 | OLVA Latino Amisa (Women) - Circolo Sportivo Italiano (Women)" group-title="Maç Yayınları",01:20 | OLVA Latino Amisa (Women) - Circolo Sportivo Italiano (Women)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240601.m3u8
-#EXTINF:-1 tvg-name="01:30 | ABD (Pro) - Arjantin (Pro)" group-title="Maç Yayınları",01:30 | ABD (Pro) - Arjantin (Pro)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240615.m3u8
-#EXTINF:-1 tvg-name="01:30 | SESI U19 - Sentro Olimpiko U19CANLI" group-title="Maç Yayınları",01:30 | SESI U19 - Sentro Olimpiko U19CANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240669.m3u8
-#EXTINF:-1 tvg-name="01:30 | Chapeco (w) - Vila Nova (w)" group-title="Maç Yayınları",01:30 | Chapeco (w) - Vila Nova (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481465.m3u8
-#EXTINF:-1 tvg-name="01:50 | Arjantin - ABDCANLI" group-title="Maç Yayınları",01:50 | Arjantin - ABDCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240699.m3u8
-#EXTINF:-1 tvg-name="01:50 | İtalya (Bayanlar) - Çin (Bayanlar)" group-title="Maç Yayınları",01:50 | İtalya (Bayanlar) - Çin (Bayanlar)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240698.m3u8
-#EXTINF:-1 tvg-name="21:40 | Avustralya - ArjantinCANLI" group-title="Maç Yayınları",21:40 | Avustralya - ArjantinCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240406.m3u8
-#EXTINF:-1 tvg-name="22:00 | Ukrayna - ÇinCANLI" group-title="Maç Yayınları",22:00 | Ukrayna - ÇinCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240457.m3u8
-#EXTINF:-1 tvg-name="22:50 | Bauru - ZhetysuCANLI" group-title="Maç Yayınları",22:50 | Bauru - ZhetysuCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21239819.m3u8
-#EXTINF:-1 tvg-name="23:30 | Latino Amisa (w) - Circolo Sportivo Italiano (w)" group-title="Maç Yayınları",23:30 | Latino Amisa (w) - Circolo Sportivo Italiano (w)
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42481535.m3u8
-#EXTINF:-1 tvg-name="00:00 | Janae Preston - Salma DjoubriCANLI" group-title="Maç Yayınları",00:00 | Janae Preston - Salma DjoubriCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240265.m3u8
-#EXTINF:-1 tvg-name="00:00 | Nicholas Meyers - Maddoxl LundellCANLI" group-title="Maç Yayınları",00:00 | Nicholas Meyers - Maddoxl LundellCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240254.m3u8
-#EXTINF:-1 tvg-name="00:07 | Janae Preston - Salma DjoubriCANLI" group-title="Maç Yayınları",00:07 | Janae Preston - Salma DjoubriCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480863.m3u8
-#EXTINF:-1 tvg-name="00:10 | Wesley Cotton - Gabriel PorrasCANLI" group-title="Maç Yayınları",00:10 | Wesley Cotton - Gabriel PorrasCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240276.m3u8
-#EXTINF:-1 tvg-name="00:10 | Victoria Mulville - Dia EvtimovaCANLI" group-title="Maç Yayınları",00:10 | Victoria Mulville - Dia EvtimovaCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240288.m3u8
-#EXTINF:-1 tvg-name="00:14 | Victoria Mulville - Dia EvtimovaCANLI" group-title="Maç Yayınları",00:14 | Victoria Mulville - Dia EvtimovaCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480909.m3u8
-#EXTINF:-1 tvg-name="00:20 | Raphael Botran Neutz - AJ DimCANLI" group-title="Maç Yayınları",00:20 | Raphael Botran Neutz - AJ DimCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240339.m3u8
-#EXTINF:-1 tvg-name="00:30 | Victor Zimin - Igor FeoktistovCANLI" group-title="Maç Yayınları",00:30 | Victor Zimin - Igor FeoktistovCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240347.m3u8
-#EXTINF:-1 tvg-name="00:40 | Isaac Guerrero Hernandez Teo Pillani - Leonardo Angeloni Antoni FabreCANLI" group-title="Maç Yayınları",00:40 | Isaac Guerrero Hernandez Teo Pillani - Leonardo Angeloni Antoni FabreCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240422.m3u8
-#EXTINF:-1 tvg-name="00:45 | Letizia Corsini - Corey MontoyaCANLI" group-title="Maç Yayınları",00:45 | Letizia Corsini - Corey MontoyaCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240453.m3u8
-#EXTINF:-1 tvg-name="00:50 | Artem Sarychev - Artem YashchukCANLI" group-title="Maç Yayınları",00:50 | Artem Sarychev - Artem YashchukCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240468.m3u8
-#EXTINF:-1 tvg-name="01:10 | Owen Megargee - Yesunge NdumbeCANLI" group-title="Maç Yayınları",01:10 | Owen Megargee - Yesunge NdumbeCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240561.m3u8
-#EXTINF:-1 tvg-name="01:20 | Joaquin Bianchi Tyler Mercier - Walid Ahouda Yassine DlimiCANLI" group-title="Maç Yayınları",01:20 | Joaquin Bianchi Tyler Mercier - Walid Ahouda Yassine DlimiCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240589.m3u8
-#EXTINF:-1 tvg-name="01:30 | Shelby Prince Cristina Rovira - Rasheeda McAdoo Mariella ThammCANLI" group-title="Maç Yayınları",01:30 | Shelby Prince Cristina Rovira - Rasheeda McAdoo Mariella ThammCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21240680.m3u8
-#EXTINF:-1 tvg-name="23:00 | Ryan Newborn - Flora Farkaslaki HintsCANLI" group-title="Maç Yayınları",23:00 | Ryan Newborn - Flora Farkaslaki HintsCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21239914.m3u8
-#EXTINF:-1 tvg-name="23:10 | Stanislava Bobrovnikova - Capucine JauffretCANLI" group-title="Maç Yayınları",23:10 | Stanislava Bobrovnikova - Capucine JauffretCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21239992.m3u8
-#EXTINF:-1 tvg-name="23:22 | Stanislava Bobrovnikova - Capucine JauffretCANLI" group-title="Maç Yayınları",23:22 | Stanislava Bobrovnikova - Capucine JauffretCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42480317.m3u8
+#EXTINF:-1 tvg-name="12:00 | Elite Kings FC - Royal Dagon FCCANLI" group-title="Maç Yayınları",12:00 | Elite Kings FC - Royal Dagon FCCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488075.m3u8
+#EXTINF:-1 tvg-name="12:30 | PGUFKSiT Kazan - YUFU Rostov-na-DonuCANLI" group-title="Maç Yayınları",12:30 | PGUFKSiT Kazan - YUFU Rostov-na-DonuCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244060.m3u8
+#EXTINF:-1 tvg-name="13:00 | Araz-Naxcıvan II - Neftchi Baku IICANLI" group-title="Maç Yayınları",13:00 | Araz-Naxcıvan II - Neftchi Baku IICANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244307.m3u8
+#EXTINF:-1 tvg-name="13:00 | Shashemene City - NibCANLI" group-title="Maç Yayınları",13:00 | Shashemene City - NibCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244233.m3u8
+#EXTINF:-1 tvg-name="13:00 | Simal - MOIK BakuCANLI" group-title="Maç Yayınları",13:00 | Simal - MOIK BakuCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488829.m3u8
+#EXTINF:-1 tvg-name="13:00 | Shashemene Kenema - Nib FCCANLI" group-title="Maç Yayınları",13:00 | Shashemene Kenema - Nib FCCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488799.m3u8
+#EXTINF:-1 tvg-name="13:10 | Monolith+ - Academy+" group-title="Maç Yayınları",13:10 | Monolith+ - Academy+
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244538.m3u8
+#EXTINF:-1 tvg-name="13:10 | B-YSU - ASFLCANLI" group-title="Maç Yayınları",13:10 | B-YSU - ASFLCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244528.m3u8
+#EXTINF:-1 tvg-name="13:10 | Demizes - Kings FCCANLI" group-title="Maç Yayınları",13:10 | Demizes - Kings FCCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244512.m3u8
+#EXTINF:-1 tvg-name="13:11 | Sevilla (Quezzy) - Atletico Madrid (Cody)" group-title="Maç Yayınları",13:11 | Sevilla (Quezzy) - Atletico Madrid (Cody)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244508.m3u8
+#EXTINF:-1 tvg-name="13:13 | Birmingham + - Charleston +" group-title="Maç Yayınları",13:13 | Birmingham + - Charleston +
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244379.m3u8
+#EXTINF:-1 tvg-name="13:19 | St. Louis + - Fusion +" group-title="Maç Yayınları",13:19 | St. Louis + - Fusion +
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244458.m3u8
+#EXTINF:-1 tvg-name="13:19 | Dongying Oilers - Weifang AthleticCANLI" group-title="Maç Yayınları",13:19 | Dongying Oilers - Weifang AthleticCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244261.m3u8
+#EXTINF:-1 tvg-name="13:19 | Anteria (3x3) - Commander (3x3)" group-title="Maç Yayınları",13:19 | Anteria (3x3) - Commander (3x3)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244552.m3u8
+#EXTINF:-1 tvg-name="13:20 | Mirabel (2x2) - Mirador (2x2)" group-title="Maç Yayınları",13:20 | Mirabel (2x2) - Mirador (2x2)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244511.m3u8
+#EXTINF:-1 tvg-name="13:22 | Monsters (2x2) - Stars (2x2)" group-title="Maç Yayınları",13:22 | Monsters (2x2) - Stars (2x2)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244536.m3u8
+#EXTINF:-1 tvg-name="13:23 | INOSTR - MEDCANLI" group-title="Maç Yayınları",13:23 | INOSTR - MEDCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244502.m3u8
+#EXTINF:-1 tvg-name="13:24 | Bayern (Amatörler) - Stuttgart (Amatörler)" group-title="Maç Yayınları",13:24 | Bayern (Amatörler) - Stuttgart (Amatörler)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244403.m3u8
+#EXTINF:-1 tvg-name="13:36 | Fuxin - HefeiCANLI" group-title="Maç Yayınları",13:36 | Fuxin - HefeiCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244500.m3u8
+#EXTINF:-1 tvg-name="13:38 | YLPL - TYDACANLI" group-title="Maç Yayınları",13:38 | YLPL - TYDACANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244469.m3u8
+#EXTINF:-1 tvg-name="13:41 | Cordoba+ - Mons+" group-title="Maç Yayınları",13:41 | Cordoba+ - Mons+
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244553.m3u8
+#EXTINF:-1 tvg-name="13:43 | Ichigo (sub) - Koumori (sub)" group-title="Maç Yayınları",13:43 | Ichigo (sub) - Koumori (sub)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244507.m3u8
+#EXTINF:-1 tvg-name="13:45 | Palermo+ - Stuttgart+" group-title="Maç Yayınları",13:45 | Palermo+ - Stuttgart+
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244531.m3u8
+#EXTINF:-1 tvg-name="13:45 | Maestro (sub) - Pushkar (sub)" group-title="Maç Yayınları",13:45 | Maestro (sub) - Pushkar (sub)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244506.m3u8
+#EXTINF:-1 tvg-name="13:50 | Daarusalaam - YaaqshiidCANLI" group-title="Maç Yayınları",13:50 | Daarusalaam - YaaqshiidCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244571.m3u8
+#EXTINF:-1 tvg-name="13:55 | Juventus (Exort) - RB Leipzig (Foks)" group-title="Maç Yayınları",13:55 | Juventus (Exort) - RB Leipzig (Foks)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244510.m3u8
+#EXTINF:-1 tvg-name="13:57 | ART - MATHCANLI" group-title="Maç Yayınları",13:57 | ART - MATHCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244493.m3u8
+#EXTINF:-1 tvg-name="13:58 | Picinguaba - CafearaCANLI" group-title="Maç Yayınları",13:58 | Picinguaba - CafearaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244498.m3u8
+#EXTINF:-1 tvg-name="13:59 | Berliner Dynamo (Amatörler) - Alemannia Aachen (Amatörler)" group-title="Maç Yayınları",13:59 | Berliner Dynamo (Amatörler) - Alemannia Aachen (Amatörler)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244404.m3u8
+#EXTINF:-1 tvg-name="13:59 | Nijmegen (Amatörler) - Roda (Amatörler)" group-title="Maç Yayınları",13:59 | Nijmegen (Amatörler) - Roda (Amatörler)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244402.m3u8
+#EXTINF:-1 tvg-name="13:59 | Camama - MungoCANLI" group-title="Maç Yayınları",13:59 | Camama - MungoCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244556.m3u8
+#EXTINF:-1 tvg-name="Division 4х4 | Zwolle (Amatörler) - Heracles (Amatörler)" group-title="Maç Yayınları",Division 4х4 | Zwolle (Amatörler) - Heracles (Amatörler)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244577.m3u8
+#EXTINF:-1 tvg-name="12:00 | Bangladesh - MaldivesCANLI" group-title="Maç Yayınları",12:00 | Bangladesh - MaldivesCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488309.m3u8
+#EXTINF:-1 tvg-name="12:50 | MUIS (Women) - Royal OUIS Gulls (Women)" group-title="Maç Yayınları",12:50 | MUIS (Women) - Royal OUIS Gulls (Women)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244305.m3u8
+#EXTINF:-1 tvg-name="13:00 | Daegu KOGAS - Wonju Dongbu PromyCANLI" group-title="Maç Yayınları",13:00 | Daegu KOGAS - Wonju Dongbu PromyCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244221.m3u8
+#EXTINF:-1 tvg-name="13:00 | Daegu Korea Gas Corporation - Wonju Dongbu PromyCANLI" group-title="Maç Yayınları",13:00 | Daegu Korea Gas Corporation - Wonju Dongbu PromyCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488775.m3u8
+#EXTINF:-1 tvg-name="13:00 | Beijing Beikong (res.) - Jilin Northeast Tigers (res.)" group-title="Maç Yayınları",13:00 | Beijing Beikong (res.) - Jilin Northeast Tigers (res.)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488907.m3u8
+#EXTINF:-1 tvg-name="13:00 | Ningbo Fubon Rockets (res.) - Zhejiang Chouzhou Golden Bulls (res.)" group-title="Maç Yayınları",13:00 | Ningbo Fubon Rockets (res.) - Zhejiang Chouzhou Golden Bulls (res.)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488909.m3u8
+#EXTINF:-1 tvg-name="13:13 | Kazan - KrasnodarCANLI" group-title="Maç Yayınları",13:13 | Kazan - KrasnodarCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244191.m3u8
+#EXTINF:-1 tvg-name="13:16 | Jinan Cyclones - Xi'an LegendsCANLI" group-title="Maç Yayınları",13:16 | Jinan Cyclones - Xi'an LegendsCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21243919.m3u8
+#EXTINF:-1 tvg-name="13:20 | Pannonia BC - Olympia NSCANLI" group-title="Maç Yayınları",13:20 | Pannonia BC - Olympia NSCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42489103.m3u8
+#EXTINF:-1 tvg-name="13:23 | IPBL Foxes (Bayanlar) - IPBL Sharks (Bayanlar)" group-title="Maç Yayınları",13:23 | IPBL Foxes (Bayanlar) - IPBL Sharks (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244180.m3u8
+#EXTINF:-1 tvg-name="13:24 | Taipans - NextCANLI" group-title="Maç Yayınları",13:24 | Taipans - NextCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244128.m3u8
+#EXTINF:-1 tvg-name="13:27 | Ningbo Rockets II - Zhejiang Golden Bulls IICANLI" group-title="Maç Yayınları",13:27 | Ningbo Rockets II - Zhejiang Golden Bulls IICANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244288.m3u8
+#EXTINF:-1 tvg-name="13:28 | Beijing Beikong II - Jilin Northeast Tigers IICANLI" group-title="Maç Yayınları",13:28 | Beijing Beikong II - Jilin Northeast Tigers IICANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244287.m3u8
+#EXTINF:-1 tvg-name="13:35 | Spartacus - PaseCANLI" group-title="Maç Yayınları",13:35 | Spartacus - PaseCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244327.m3u8
+#EXTINF:-1 tvg-name="13:35 | IPBL Bears - IPBL OctopusCANLI" group-title="Maç Yayınları",13:35 | IPBL Bears - IPBL OctopusCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244174.m3u8
+#EXTINF:-1 tvg-name="13:36 | IPBL Hawks - IPBL HyenasCANLI" group-title="Maç Yayınları",13:36 | IPBL Hawks - IPBL HyenasCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244154.m3u8
+#EXTINF:-1 tvg-name="13:37 | Shakhty (Bayanlar) - Balashikha (Bayanlar)" group-title="Maç Yayınları",13:37 | Shakhty (Bayanlar) - Balashikha (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244212.m3u8
+#EXTINF:-1 tvg-name="13:52 | Belgorod - SaratovCANLI" group-title="Maç Yayınları",13:52 | Belgorod - SaratovCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244272.m3u8
+#EXTINF:-1 tvg-name="13:55 | Berezniki (Bayanlar) - Khimki (Bayanlar)" group-title="Maç Yayınları",13:55 | Berezniki (Bayanlar) - Khimki (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244182.m3u8
+#EXTINF:-1 tvg-name="13:56 | No Limits - UntouchableCANLI" group-title="Maç Yayınları",13:56 | No Limits - UntouchableCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244193.m3u8
+#EXTINF:-1 tvg-name="NBA 2K26. Cyber Euro League | Dubai (cyber) - Valencia (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber Euro League | Dubai (cyber) - Valencia (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57292140.m3u8
+#EXTINF:-1 tvg-name="NBA 2K26. Cyber Euro League | Maccabi Tel Aviv (cyber) - Hapoel Tel Aviv (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber Euro League | Maccabi Tel Aviv (cyber) - Hapoel Tel Aviv (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291601.m3u8
+#EXTINF:-1 tvg-name="NBA 2K26. Cyber League | Dallas Mavericks (cyber) - Oklahoma City Thunder (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber League | Dallas Mavericks (cyber) - Oklahoma City Thunder (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291860.m3u8
+#EXTINF:-1 tvg-name="NBA 2K26. Cyber League | Los Angeles Clippers (cyber) - Minnesota Timberwolves (cyber)" group-title="Maç Yayınları",NBA 2K26. Cyber League | Los Angeles Clippers (cyber) - Minnesota Timberwolves (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291149.m3u8
+#EXTINF:-1 tvg-name="NBA 2K27. Cyber League | Atlanta Hawks (cyber) - Toronto Raptors (cyber)" group-title="Maç Yayınları",NBA 2K27. Cyber League | Atlanta Hawks (cyber) - Toronto Raptors (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291861.m3u8
+#EXTINF:-1 tvg-name="NBA 2K27. Cyber League | Cleveland Cavaliers (cyber) - Miami Heat (cyber)" group-title="Maç Yayınları",NBA 2K27. Cyber League | Cleveland Cavaliers (cyber) - Miami Heat (cyber)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech57291150.m3u8
+#EXTINF:-1 tvg-name="11:58 | Kostanay (w) - Kaysar (w)" group-title="Maç Yayınları",11:58 | Kostanay (w) - Kaysar (w)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488367.m3u8
+#EXTINF:-1 tvg-name="12:45 | Orenburzhie-UOR - Lokomotiv SSHORCANLI" group-title="Maç Yayınları",12:45 | Orenburzhie-UOR - Lokomotiv SSHORCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244269.m3u8
+#EXTINF:-1 tvg-name="13:00 | GS Caltex (Bayanlar) - Hyundai EC Hillstate (Bayanlar)" group-title="Maç Yayınları",13:00 | GS Caltex (Bayanlar) - Hyundai EC Hillstate (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244218.m3u8
+#EXTINF:-1 tvg-name="13:00 | Incheon KAL Jumbos - Seoul Woori CardCANLI" group-title="Maç Yayınları",13:00 | Incheon KAL Jumbos - Seoul Woori CardCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244213.m3u8
+#EXTINF:-1 tvg-name="13:00 | GS Caltex Seoul (w) - Suwon Hyundai (w)" group-title="Maç Yayınları",13:00 | GS Caltex Seoul (w) - Suwon Hyundai (w)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488769.m3u8
+#EXTINF:-1 tvg-name="13:11 | Arjantin - İspanyaCANLI" group-title="Maç Yayınları",13:11 | Arjantin - İspanyaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244048.m3u8
+#EXTINF:-1 tvg-name="13:21 | İtalya (Pro) - Austria (Pro)" group-title="Maç Yayınları",13:21 | İtalya (Pro) - Austria (Pro)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244523.m3u8
+#EXTINF:-1 tvg-name="13:28 | Arjantin - PolonyaCANLI" group-title="Maç Yayınları",13:28 | Arjantin - PolonyaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244133.m3u8
+#EXTINF:-1 tvg-name="13:31 | Kostanay (Bayanlar) - Kaysar (Bayanlar)" group-title="Maç Yayınları",13:31 | Kostanay (Bayanlar) - Kaysar (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244017.m3u8
+#EXTINF:-1 tvg-name="13:33 | Ukrayna - LetonyaCANLI" group-title="Maç Yayınları",13:33 | Ukrayna - LetonyaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244409.m3u8
+#EXTINF:-1 tvg-name="13:46 | Rusya - İtalyaCANLI" group-title="Maç Yayınları",13:46 | Rusya - İtalyaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244295.m3u8
+#EXTINF:-1 tvg-name="13:57 | Japonya (Bayanlar) - İtalya (Bayanlar)" group-title="Maç Yayınları",13:57 | Japonya (Bayanlar) - İtalya (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244041.m3u8
+#EXTINF:-1 tvg-name="13:57 | Çin (Bayanlar) - ABD (Bayanlar)" group-title="Maç Yayınları",13:57 | Çin (Bayanlar) - ABD (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21243730.m3u8
+#EXTINF:-1 tvg-name="13:58 | Dinamo (4x4) - Stroitel (4x4)" group-title="Maç Yayınları",13:58 | Dinamo (4x4) - Stroitel (4x4)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244127.m3u8
+#EXTINF:-1 tvg-name="Belarus. Liga Pro | Molot-Pro - Plamya-ProCANLI" group-title="Maç Yayınları",Belarus. Liga Pro | Molot-Pro - Plamya-ProCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244108.m3u8
+#EXTINF:-1 tvg-name="11:00 | Kamilla Bartone - Lamis Alhussein Abdel AzizCANLI" group-title="Maç Yayınları",11:00 | Kamilla Bartone - Lamis Alhussein Abdel AzizCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21243475.m3u8
+#EXTINF:-1 tvg-name="11:04 | Kamilla Bartone - Lamis Alhussein Abdel AzizCANLI" group-title="Maç Yayınları",11:04 | Kamilla Bartone - Lamis Alhussein Abdel AzizCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42487283.m3u8
+#EXTINF:-1 tvg-name="12:00 | Thomas Drayton - Theo CoatsCANLI" group-title="Maç Yayınları",12:00 | Thomas Drayton - Theo CoatsCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21243931.m3u8
+#EXTINF:-1 tvg-name="12:15 | Nedunchezhiyan/Singh - Castelnuovo/HsuCANLI" group-title="Maç Yayınları",12:15 | Nedunchezhiyan/Singh - Castelnuovo/HsuCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244028.m3u8
+#EXTINF:-1 tvg-name="12:20 | Alam/Alcantara - Zapp/OhCANLI" group-title="Maç Yayınları",12:20 | Alam/Alcantara - Zapp/OhCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244057.m3u8
+#EXTINF:-1 tvg-name="12:20 | Karan Singh/Jeevan Nedunchezhiyan - Luca Castelnuovo/Hsu JeffreyCANLI" group-title="Maç Yayınları",12:20 | Karan Singh/Jeevan Nedunchezhiyan - Luca Castelnuovo/Hsu JeffreyCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488389.m3u8
+#EXTINF:-1 tvg-name="12:45 | Isaro/Sornlaksup - Delaney/PurcellCANLI" group-title="Maç Yayınları",12:45 | Isaro/Sornlaksup - Delaney/PurcellCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244175.m3u8
+#EXTINF:-1 tvg-name="12:52 | Ekaterina Tupitsyna - Alisa ZiatdinovaCANLI" group-title="Maç Yayınları",12:52 | Ekaterina Tupitsyna - Alisa ZiatdinovaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244244.m3u8
+#EXTINF:-1 tvg-name="13:00 | Lui Maxted - Martin BorisioukCANLI" group-title="Maç Yayınları",13:00 | Lui Maxted - Martin BorisioukCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244302.m3u8
+#EXTINF:-1 tvg-name="13:00 | Shao/Shek - Aikawa/ZolotarevaCANLI" group-title="Maç Yayınları",13:00 | Shao/Shek - Aikawa/ZolotarevaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244229.m3u8
+#EXTINF:-1 tvg-name="13:00 | Aidan Mchugh - Lorenzo RottoliCANLI" group-title="Maç Yayınları",13:00 | Aidan Mchugh - Lorenzo RottoliCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244300.m3u8
+#EXTINF:-1 tvg-name="13:06 | Lui Maxted - Martin BorisioukCANLI" group-title="Maç Yayınları",13:06 | Lui Maxted - Martin BorisioukCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488937.m3u8
+#EXTINF:-1 tvg-name="13:07 | Aidan Mchugh - Lorenzo RottoliCANLI" group-title="Maç Yayınları",13:07 | Aidan Mchugh - Lorenzo RottoliCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42488933.m3u8
+#EXTINF:-1 tvg-name="13:15 | James Mcgloughlin - Jakub PracharCANLI" group-title="Maç Yayınları",13:15 | James Mcgloughlin - Jakub PracharCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244388.m3u8
+#EXTINF:-1 tvg-name="13:15 | Beatrice Ricci - Victoria MilovanovaCANLI" group-title="Maç Yayınları",13:15 | Beatrice Ricci - Victoria MilovanovaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244366.m3u8
+#EXTINF:-1 tvg-name="13:20 | Elena Bartko - Stanislava NuzhdinaCANLI" group-title="Maç Yayınları",13:20 | Elena Bartko - Stanislava NuzhdinaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244542.m3u8
+#EXTINF:-1 tvg-name="13:20 | Beatrice Ricci - Victoria MilovanovaCANLI" group-title="Maç Yayınları",13:20 | Beatrice Ricci - Victoria MilovanovaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42489065.m3u8
+#EXTINF:-1 tvg-name="13:29 | Alla Dzhafarova - Oksana NuzhnenkoCANLI" group-title="Maç Yayınları",13:29 | Alla Dzhafarova - Oksana NuzhnenkoCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21244340.m3u8
 #EXTINF:-1 tvg-name="BeIN Sports 1" group-title="Andro TV",BeIN Sports 1
 https://andro.evrenesoglu257.click/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 tvg-name="BeIN Sports 2" group-title="Andro TV",BeIN Sports 2
