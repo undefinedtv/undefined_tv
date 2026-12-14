@@ -61,6 +61,86 @@ https://g1b.d72577a9dd0ec74.cfd/fbtv/mono.m3u8|Referer=https://taraftarium1093.x
 https://g1b.d72577a9dd0ec74.cfd/gstv/mono.m3u8|Referer=https://taraftarium1093.xyz/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36&Origin=https://taraftarium1093.xyz&Accept-Language=en-US&Accept=*/*&Cache-Control=no-cache&Pragma=no-cache&Sec-CH-UA-Mobile=?0&Sec-CH-UA-Platform="Windows"&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-name="TJK TV" tvg-logo="" group-title="Patron TV",TJK TV
 https://g1b.d72577a9dd0ec74.cfd/tjktv/mono.m3u8|Referer=https://taraftarium1093.xyz/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36&Origin=https://taraftarium1093.xyz&Accept-Language=en-US&Accept=*/*&Cache-Control=no-cache&Pragma=no-cache&Sec-CH-UA-Mobile=?0&Sec-CH-UA-Platform="Windows"&Sec-Fetch-Dest=empty&Sec-Fetch-Mode=cors&Sec-Fetch-Site=cross-site
+#EXTINF:-1 group-title="Renconnect TV",beIN Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/601/index.m3u8?md5=6UIAxV5VAxQA0I1HgmfGlA&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",beIN Sports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/602/index.m3u8?md5=SURNju7rT0Fsq9uOIh50Sg&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",beIN Sports 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/603/index.m3u8?md5=HVX60QyI9kSppR3SmEJJiw&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",beIN Sports 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/604/index.m3u8?md5=r7vdb7Ef2eRM_17BRRhgzA&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",beIN Sports 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/605/index.m3u8?md5=FX7MhKpd4kdpAAlrhVtm4g&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",S Sport 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/607/index.m3u8?md5=jgCSTNKI2hoPb1FH4QTBmQ&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",S Sport 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/608/index.m3u8?md5=YblC39ngWrWqwfisHi-dJw&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",Smart Spor 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/609/index.m3u8?md5=wj6dnCVQpUHz7HQ_VuI52A&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",Smart Spor 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/610/index.m3u8?md5=1qBF2S6g0rdtbqMAetGpwQ&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",Tivibu Spor 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/701/index.m3u8?md5=tF0BNW6oR-fKlHaMt394ZA&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",Tivibu Spor 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/702/index.m3u8?md5=eGNqSgt5ytDYYEyZP-fuwg&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",Tivibu Spor 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/703/index.m3u8?md5=RZbdjR7uc0Tzo5cKiyaTAg&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",Tivibu Spor 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/704/index.m3u8?md5=T0kZS7cHXDVIbavVjIa8sg&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",beIN Haber
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/beinsportshaber/index.m3u8?md5=wkRFqF9h8ppKpwVkLrJnfQ&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",Eurosport 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/eurosport1/index.m3u8?md5=Wvcb43NmWcdmv1p8738nTQ&expires=1797268255
+#EXTINF:-1 group-title="Renconnect TV",Eurosport 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
+#EXTVLCOPT:http-origin=https://bc4liveiframe1001.shop
+https://bc4livecdn1001.shop/eurosport2/index.m3u8?md5=1yN7B9MCEIIRIu2-B0-9VQ&expires=1797268255
 # Guncelleme: 2026-12-14 05:31:22.303743
 # Toplam: 10
 #EXTINF:-1 tvg-name="beIN Sports 1" group-title="Atom TV",beIN Sports 1
@@ -147,18 +227,16 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivessplus1.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamliveht.m3u8
 #EXTINF:-1 tvg-name="17:20 | Al Kuwait SC - Al Fahaheel" group-title="Maç Yayınları",17:20 | Al Kuwait SC - Al Fahaheel
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21280504.m3u8
-#EXTINF:-1 tvg-name="18:00 | UD Leiria U23 - Braga U23" group-title="Maç Yayınları",18:00 | UD Leiria U23 - Braga U23
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21280757.m3u8
 #EXTINF:-1 tvg-name="18:00 | Luhansk - Sbornaya Zaporizhzhia Oblast" group-title="Maç Yayınları",18:00 | Luhansk - Sbornaya Zaporizhzhia Oblast
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21280901.m3u8
 #EXTINF:-1 tvg-name="18:00 | ZED - Petrojet FC" group-title="Maç Yayınları",18:00 | ZED - Petrojet FC
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21280789.m3u8
+#EXTINF:-1 tvg-name="18:00 | UD Leiria U23 - Braga U23" group-title="Maç Yayınları",18:00 | UD Leiria U23 - Braga U23
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21280757.m3u8
 #EXTINF:-1 tvg-name="18:00 | Smouha Sporting Club - Zamalek SC" group-title="Maç Yayınları",18:00 | Smouha Sporting Club - Zamalek SC
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21280763.m3u8
 #EXTINF:-1 tvg-name="18:00 | UD Leiria U-23 - Sporting Braga U-23" group-title="Maç Yayınları",18:00 | UD Leiria U-23 - Sporting Braga U-23
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42561847.m3u8
-#EXTINF:-1 tvg-name="18:00 | ZED FC - Petrojet FC" group-title="Maç Yayınları",18:00 | ZED FC - Petrojet FC
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42561911.m3u8
 #EXTINF:-1 tvg-name="18:00 | Smouha - Zamalek" group-title="Maç Yayınları",18:00 | Smouha - Zamalek
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42561859.m3u8
 #EXTINF:-1 tvg-name="18:00 | AL Ittihad (w) - Nashama Al-Mustaqbal (w)" group-title="Maç Yayınları",18:00 | AL Ittihad (w) - Nashama Al-Mustaqbal (w)
@@ -169,10 +247,10 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivech21280867.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562067.m3u8
 #EXTINF:-1 tvg-name="18:20 | Al-Wahda Mecca U21 - Al Watan U21" group-title="Maç Yayınları",18:20 | Al-Wahda Mecca U21 - Al Watan U21
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21281067.m3u8
-#EXTINF:-1 tvg-name="19:00 | Slavia Sofia - CSKA Sofia" group-title="Maç Yayınları",19:00 | Slavia Sofia - CSKA Sofia
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21281171.m3u8
 #EXTINF:-1 tvg-name="19:00 | Al Sadd SC - Al Rayyan SC" group-title="Maç Yayınları",19:00 | Al Sadd SC - Al Rayyan SC
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21281154.m3u8
+#EXTINF:-1 tvg-name="19:00 | Slavia Sofia - CSKA Sofia" group-title="Maç Yayınları",19:00 | Slavia Sofia - CSKA Sofia
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21281171.m3u8
 #EXTINF:-1 tvg-name="19:00 | Al-Sadd - Al Rayyan" group-title="Maç Yayınları",19:00 | Al-Sadd - Al Rayyan
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562641.m3u8
 #EXTINF:-1 tvg-name="19:00 | Slavia Sofia - CSKA Sofia" group-title="Maç Yayınları",19:00 | Slavia Sofia - CSKA Sofia
@@ -215,6 +293,8 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivech42561555.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562351.m3u8
 #EXTINF:-1 tvg-name="19:00 | Rilski Sportist - Shumen" group-title="Maç Yayınları",19:00 | Rilski Sportist - Shumen
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562717.m3u8
+#EXTINF:-1 tvg-name="19:00 | Georgia (w) - South Carolina St. (w)" group-title="Maç Yayınları",19:00 | Georgia (w) - South Carolina St. (w)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42562761.m3u8
 #EXTINF:-1 tvg-name="19:00 | Dolphins - Spiders" group-title="Maç Yayınları",19:00 | Dolphins - Spiders
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562699.m3u8
 #EXTINF:-1 tvg-name="19:00 | KK Budva - KK Sutjeska Niksic II" group-title="Maç Yayınları",19:00 | KK Budva - KK Sutjeska Niksic II
@@ -253,8 +333,12 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivech57399404.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562085.m3u8
 #EXTINF:-1 tvg-name="18:00 | Azerrail Baku - Neftchi" group-title="Maç Yayınları",18:00 | Azerrail Baku - Neftchi
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42561767.m3u8
+#EXTINF:-1 tvg-name="19:00 | Eilabun (Bayanlar) - MS Ramat Aviv (Bayanlar)" group-title="Maç Yayınları",19:00 | Eilabun (Bayanlar) - MS Ramat Aviv (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21281162.m3u8
 #EXTINF:-1 tvg-name="19:00 | Arkas Spor - Kocaeli BSB Kagit Spor" group-title="Maç Yayınları",19:00 | Arkas Spor - Kocaeli BSB Kagit Spor
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562551.m3u8
+#EXTINF:-1 tvg-name="19:00 | Shabab Al Hussein - Al Wehdat" group-title="Maç Yayınları",19:00 | Shabab Al Hussein - Al Wehdat
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42562637.m3u8
 #EXTINF:-1 tvg-name="19:00 | Eilabun (w) - MS Ramat Aviv (w)" group-title="Maç Yayınları",19:00 | Eilabun (w) - MS Ramat Aviv (w)
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562657.m3u8
 #EXTINF:-1 tvg-name="19:00 | Misr Petrol - Al Qanah" group-title="Maç Yayınları",19:00 | Misr Petrol - Al Qanah
@@ -423,18 +507,16 @@ https://andro.evrenesoglu257.click/checklist/androstreamliveexn7.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamliveexn8.m3u8
 #EXTINF:-1 tvg-name="17:20 | Al Kuwait SC - Al FahaheelCANLI" group-title="Maç Yayınları",17:20 | Al Kuwait SC - Al FahaheelCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21280504.m3u8
-#EXTINF:-1 tvg-name="18:00 | UD Leiria U23 - Braga U23CANLI" group-title="Maç Yayınları",18:00 | UD Leiria U23 - Braga U23CANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21280757.m3u8
 #EXTINF:-1 tvg-name="18:00 | Luhansk - Sbornaya Zaporizhzhia OblastCANLI" group-title="Maç Yayınları",18:00 | Luhansk - Sbornaya Zaporizhzhia OblastCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21280901.m3u8
 #EXTINF:-1 tvg-name="18:00 | ZED - Petrojet FCCANLI" group-title="Maç Yayınları",18:00 | ZED - Petrojet FCCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21280789.m3u8
+#EXTINF:-1 tvg-name="18:00 | UD Leiria U23 - Braga U23CANLI" group-title="Maç Yayınları",18:00 | UD Leiria U23 - Braga U23CANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21280757.m3u8
 #EXTINF:-1 tvg-name="18:00 | Smouha Sporting Club - Zamalek SCCANLI" group-title="Maç Yayınları",18:00 | Smouha Sporting Club - Zamalek SCCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21280763.m3u8
 #EXTINF:-1 tvg-name="18:00 | UD Leiria U-23 - Sporting Braga U-23CANLI" group-title="Maç Yayınları",18:00 | UD Leiria U-23 - Sporting Braga U-23CANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42561847.m3u8
-#EXTINF:-1 tvg-name="18:00 | ZED FC - Petrojet FCCANLI" group-title="Maç Yayınları",18:00 | ZED FC - Petrojet FCCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech42561911.m3u8
 #EXTINF:-1 tvg-name="18:00 | Smouha - ZamalekCANLI" group-title="Maç Yayınları",18:00 | Smouha - ZamalekCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42561859.m3u8
 #EXTINF:-1 tvg-name="18:00 | AL Ittihad (w) - Nashama Al-Mustaqbal (w)" group-title="Maç Yayınları",18:00 | AL Ittihad (w) - Nashama Al-Mustaqbal (w)
@@ -445,10 +527,10 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivech21280867.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562067.m3u8
 #EXTINF:-1 tvg-name="18:20 | Al-Wahda Mecca U21 - Al Watan U21CANLI" group-title="Maç Yayınları",18:20 | Al-Wahda Mecca U21 - Al Watan U21CANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21281067.m3u8
-#EXTINF:-1 tvg-name="19:00 | Slavia Sofia - CSKA SofiaCANLI" group-title="Maç Yayınları",19:00 | Slavia Sofia - CSKA SofiaCANLI
-https://andro.evrenesoglu257.click/checklist/androstreamlivech21281171.m3u8
 #EXTINF:-1 tvg-name="19:00 | Al Sadd SC - Al Rayyan SCCANLI" group-title="Maç Yayınları",19:00 | Al Sadd SC - Al Rayyan SCCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech21281154.m3u8
+#EXTINF:-1 tvg-name="19:00 | Slavia Sofia - CSKA SofiaCANLI" group-title="Maç Yayınları",19:00 | Slavia Sofia - CSKA SofiaCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21281171.m3u8
 #EXTINF:-1 tvg-name="19:00 | Al-Sadd - Al RayyanCANLI" group-title="Maç Yayınları",19:00 | Al-Sadd - Al RayyanCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562641.m3u8
 #EXTINF:-1 tvg-name="19:00 | Slavia Sofia - CSKA SofiaCANLI" group-title="Maç Yayınları",19:00 | Slavia Sofia - CSKA SofiaCANLI
@@ -491,6 +573,8 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivech42561555.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562351.m3u8
 #EXTINF:-1 tvg-name="19:00 | Rilski Sportist - ShumenCANLI" group-title="Maç Yayınları",19:00 | Rilski Sportist - ShumenCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562717.m3u8
+#EXTINF:-1 tvg-name="19:00 | Georgia (w) - South Carolina St. (w)" group-title="Maç Yayınları",19:00 | Georgia (w) - South Carolina St. (w)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42562761.m3u8
 #EXTINF:-1 tvg-name="19:00 | Dolphins - SpidersCANLI" group-title="Maç Yayınları",19:00 | Dolphins - SpidersCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562699.m3u8
 #EXTINF:-1 tvg-name="19:00 | KK Budva - KK Sutjeska Niksic IICANLI" group-title="Maç Yayınları",19:00 | KK Budva - KK Sutjeska Niksic IICANLI
@@ -529,8 +613,12 @@ https://andro.evrenesoglu257.click/checklist/androstreamlivech57399404.m3u8
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562085.m3u8
 #EXTINF:-1 tvg-name="18:00 | Azerrail Baku - NeftchiCANLI" group-title="Maç Yayınları",18:00 | Azerrail Baku - NeftchiCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42561767.m3u8
+#EXTINF:-1 tvg-name="19:00 | Eilabun (Bayanlar) - MS Ramat Aviv (Bayanlar)" group-title="Maç Yayınları",19:00 | Eilabun (Bayanlar) - MS Ramat Aviv (Bayanlar)
+https://andro.evrenesoglu257.click/checklist/androstreamlivech21281162.m3u8
 #EXTINF:-1 tvg-name="19:00 | Arkas Spor - Kocaeli BSB Kagit SporCANLI" group-title="Maç Yayınları",19:00 | Arkas Spor - Kocaeli BSB Kagit SporCANLI
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562551.m3u8
+#EXTINF:-1 tvg-name="19:00 | Shabab Al Hussein - Al WehdatCANLI" group-title="Maç Yayınları",19:00 | Shabab Al Hussein - Al WehdatCANLI
+https://andro.evrenesoglu257.click/checklist/androstreamlivech42562637.m3u8
 #EXTINF:-1 tvg-name="19:00 | Eilabun (w) - MS Ramat Aviv (w)" group-title="Maç Yayınları",19:00 | Eilabun (w) - MS Ramat Aviv (w)
 https://andro.evrenesoglu257.click/checklist/androstreamlivech42562657.m3u8
 #EXTINF:-1 tvg-name="19:00 | Misr Petrol - Al QanahCANLI" group-title="Maç Yayınları",19:00 | Misr Petrol - Al QanahCANLI
